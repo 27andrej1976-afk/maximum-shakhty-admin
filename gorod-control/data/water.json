@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "checkedAt": "2026-11-29T09:20:37.785614+00:00",
+  "checkedAt": "2026-11-29T17:59:15.649795+00:00",
   "events": [
     {
       "id": "water-city-repost-d3b9f2dd2d7296df3bcc",
@@ -298,7 +298,7 @@
       "requiresReview": true,
       "noticeId": "city-repost/3f20bf59ded7927e01e5",
       "category": "water",
-      "status": "active",
+      "status": "unconfirmed",
       "revision": 1,
       "evidence": [
         "https://news-don.ru/society/2026/11/29/157812.html"
@@ -337,7 +337,7 @@
       "requiresReview": true,
       "noticeId": "city-repost/0af510c0c0dff9c78e58",
       "category": "water",
-      "status": "active",
+      "status": "unconfirmed",
       "revision": 1,
       "evidence": [
         "https://newsrostov.ru/other/2026/11/29/611725.html"
@@ -431,83 +431,6 @@
     }
   ],
   "incidents": [
-    {
-      "id": "water-oursv-1834",
-      "publishedAt": "2026-11-13T18:02:00+03:00",
-      "kind": "emergency",
-      "start": "2026-11-13T18:02:00+03:00",
-      "end": "2026-11-13T20:00:00+03:00",
-      "startBasis": "publication",
-      "endBasis": "estimated",
-      "resolvedAt": null,
-      "workSite": "ул тимирязева д. 2 планируемое время|",
-      "url": "https://newsrostov.ru/society/2026/11/13/606304.html",
-      "officialUrl": "https://rovodokanal.ru/emergency-alerts/1834",
-      "source": "ГУП РО УРСВ — перепечатка",
-      "origin": "verified_repost",
-      "text": "Филиал \"Шахтинский\" сообщает:\nВажная информация\nПричина\nВ связи с увеличением объёма аварийно-ремонтных работ по адресу: ул. Тимирязева, д. 2 планируемое время завершения увеличено до 20-00 час. 13.11.2026 г.\nАдреса:\nг Шахты, ул Тимирязева\nг Шахты, ул Песчаная\nг Шахты, ул Севанская\nг Шахты, Ямской пер\nг Шахты, пер Крутой Спуск\nг Шахты, Фестивальный пер\nг Шахты, ул Минусинская\nг Шахты, ул Стрельникова\nг Шахты, ул Мехлесхоз\nг Шахты, Кутовой пер\nПодробнее: https://rovodokanal.ru/emergency-alerts/1834",
-      "textSha256": "f31f84cc5ffb44181183965c866803b655ea316d21c3840b42366f0d480a6f45",
-      "affected": [
-        {
-          "street": "ул Тимирязева",
-          "houses": []
-        },
-        {
-          "street": "ул Песчаная",
-          "houses": []
-        },
-        {
-          "street": "ул Севанская",
-          "houses": []
-        },
-        {
-          "street": "пер Ямской",
-          "houses": []
-        },
-        {
-          "street": "пер Крутой Спуск",
-          "houses": []
-        },
-        {
-          "street": "пер Фестивальный",
-          "houses": []
-        },
-        {
-          "street": "ул Минусинская",
-          "houses": []
-        },
-        {
-          "street": "ул Стрельникова",
-          "houses": []
-        },
-        {
-          "street": "пер Кутовой",
-          "houses": []
-        }
-      ],
-      "zones": [],
-      "unmappedAreaText": [
-        "ул Мехлесхоз"
-      ],
-      "sourceId": "repost_rostov",
-      "mirror": "newsrostov.ru",
-      "reviewRequired": true,
-      "requiresReview": true,
-      "noticeId": "oursv/1834",
-      "category": "water",
-      "status": "active",
-      "revision": 1,
-      "evidence": [
-        "https://newsrostov.ru/society/2026/11/13/606304.html"
-      ],
-      "updates": [
-        "oursv/1834"
-      ],
-      "point": null,
-      "precision": "street",
-      "description": "Филиал \"Шахтинский\" сообщает: Важная информация Причина В связи с увеличением объёма аварийно-ремонтных работ по адресу: ул. Тимирязева, д. 2 планируемое время завершения увеличено до 20-00 час. 13.11.2026 г. Адреса: г Шахты, ул Тимирязева г Шахты, ул Песчаная г Шахты, ул Севанская г Шахты, Ямской пер г Шахты, пер Крутой Спуск г Шахты, Фестивальный пер г Шахты, ул Минусинская г Шахты, ул Стрельникова г Шахты, ул Мехлесхоз г Шахты, Кутов",
-      "title": "Ограничение водоснабжения"
-    },
     {
       "id": "water-city-repost-dd697161063a55b68964",
       "publishedAt": "2026-11-14T11:12:45+03:00",
@@ -2739,7 +2662,7 @@
       "requiresReview": true,
       "noticeId": "city-repost/3f20bf59ded7927e01e5",
       "category": "water",
-      "status": "active",
+      "status": "unconfirmed",
       "revision": 1,
       "evidence": [
         "https://news-don.ru/society/2026/11/29/157812.html"
@@ -2778,7 +2701,7 @@
       "requiresReview": true,
       "noticeId": "city-repost/0af510c0c0dff9c78e58",
       "category": "water",
-      "status": "active",
+      "status": "unconfirmed",
       "revision": 1,
       "evidence": [
         "https://newsrostov.ru/other/2026/11/29/611725.html"
@@ -2872,132 +2795,6 @@
     }
   ],
   "notices": [
-    {
-      "id": "oursv/1834",
-      "publishedAt": "2026-11-13T18:02:00+03:00",
-      "kind": "emergency",
-      "start": "2026-11-13T18:02:00+03:00",
-      "end": "2026-11-13T20:00:00+03:00",
-      "startBasis": "publication",
-      "endBasis": "estimated",
-      "resolvedAt": null,
-      "workSite": "ул тимирязева д. 2 планируемое время|",
-      "url": "https://newsrostov.ru/society/2026/11/13/606304.html",
-      "officialUrl": "https://rovodokanal.ru/emergency-alerts/1834",
-      "source": "ГУП РО УРСВ — перепечатка",
-      "origin": "verified_repost",
-      "text": "Филиал \"Шахтинский\" сообщает:\nВажная информация\nПричина\nВ связи с увеличением объёма аварийно-ремонтных работ по адресу: ул. Тимирязева, д. 2 планируемое время завершения увеличено до 20-00 час. 13.11.2026 г.\nАдреса:\nг Шахты, ул Тимирязева\nг Шахты, ул Песчаная\nг Шахты, ул Севанская\nг Шахты, Ямской пер\nг Шахты, пер Крутой Спуск\nг Шахты, Фестивальный пер\nг Шахты, ул Минусинская\nг Шахты, ул Стрельникова\nг Шахты, ул Мехлесхоз\nг Шахты, Кутовой пер\nПодробнее: https://rovodokanal.ru/emergency-alerts/1834",
-      "textSha256": "f31f84cc5ffb44181183965c866803b655ea316d21c3840b42366f0d480a6f45",
-      "affected": [
-        {
-          "street": "ул Тимирязева",
-          "houses": []
-        },
-        {
-          "street": "ул Песчаная",
-          "houses": []
-        },
-        {
-          "street": "ул Севанская",
-          "houses": []
-        },
-        {
-          "street": "пер Ямской",
-          "houses": []
-        },
-        {
-          "street": "пер Крутой Спуск",
-          "houses": []
-        },
-        {
-          "street": "пер Фестивальный",
-          "houses": []
-        },
-        {
-          "street": "ул Минусинская",
-          "houses": []
-        },
-        {
-          "street": "ул Стрельникова",
-          "houses": []
-        },
-        {
-          "street": "пер Кутовой",
-          "houses": []
-        }
-      ],
-      "zones": [],
-      "unmappedAreaText": [
-        "ул Мехлесхоз"
-      ],
-      "sourceId": "repost_rostov",
-      "mirror": "newsrostov.ru",
-      "reviewRequired": true,
-      "requiresReview": true
-    },
-    {
-      "id": "oursv/1835",
-      "publishedAt": "2026-11-13T19:00:35+03:00",
-      "kind": "resolved",
-      "start": null,
-      "end": null,
-      "startBasis": "unknown",
-      "endBasis": "unknown",
-      "resolvedAt": null,
-      "workSite": "ул тимирязева|2",
-      "url": "https://newsrostov.ru/society/2026/11/13/606325.html",
-      "officialUrl": "https://rovodokanal.ru/emergency-alerts/1835",
-      "source": "ГУП РО УРСВ — перепечатка",
-      "origin": "verified_repost",
-      "text": "Филиал \"Шахтинский\" сообщает:\nРаботы завершены\nПричина\nВ 18-30 час. аварийно-ремонтные работы по адресу: ул. Тимирязева, д.2 завершены. Водоснабжение восстановлено.\nАдреса:\nг Шахты, ул Тимирязева\nг Шахты, ул Песчаная\nг Шахты, ул Севанская\nг Шахты, Ямской пер\nг Шахты, пер Крутой Спуск\nг Шахты, Фестивальный пер\nг Шахты, ул Минусинская\nг Шахты, ул Стрельникова\nг Шахты, ул Мехлесхоз\nг Шахты, Кутовой пер\nПодробнее: https://rovodokanal.ru/emergency-alerts/1835",
-      "textSha256": "8e5550a3def7fd61b2ce3e6acbd231c4dd4e070059451dd0f1ce2314db268bca",
-      "affected": [
-        {
-          "street": "ул Тимирязева",
-          "houses": []
-        },
-        {
-          "street": "ул Песчаная",
-          "houses": []
-        },
-        {
-          "street": "ул Севанская",
-          "houses": []
-        },
-        {
-          "street": "пер Ямской",
-          "houses": []
-        },
-        {
-          "street": "пер Крутой Спуск",
-          "houses": []
-        },
-        {
-          "street": "пер Фестивальный",
-          "houses": []
-        },
-        {
-          "street": "ул Минусинская",
-          "houses": []
-        },
-        {
-          "street": "ул Стрельникова",
-          "houses": []
-        },
-        {
-          "street": "пер Кутовой",
-          "houses": []
-        }
-      ],
-      "zones": [],
-      "unmappedAreaText": [
-        "ул Мехлесхоз"
-      ],
-      "sourceId": "repost_rostov",
-      "mirror": "newsrostov.ru",
-      "reviewRequired": true,
-      "requiresReview": true
-    },
     {
       "id": "city-repost/dd697161063a55b68964",
       "publishedAt": "2026-11-14T11:12:45+03:00",
@@ -4678,15 +4475,7 @@
       "requiresReview": true
     }
   ],
-  "unlinked": [
-    {
-      "noticeId": "oursv/1835",
-      "reason": "Завершение требует сверки места ремонта/охвата",
-      "possibleIncidentIds": [
-        "water-oursv-1834"
-      ]
-    }
-  ],
+  "unlinked": [],
   "duplicatePublications": 0,
   "revisionConflicts": [],
   "coverage": "partial",
@@ -4699,12 +4488,12 @@
       "lastPostAt": "2026-11-28T07:14:56+00:00",
       "url": "https://t.me/s/admshakhty",
       "note": "Публичные публикации администрации Шахт",
-      "checkedAt": "2026-11-29T09:20:30.945958+00:00"
+      "checkedAt": "2026-11-29T17:59:05.985980+00:00"
     },
     {
       "id": "water_kvu",
       "url": "https://kvu.su/utilities/rss.xml",
-      "checkedAt": "2026-11-29T09:20:30.945958+00:00",
+      "checkedAt": "2026-11-29T17:59:05.985980+00:00",
       "coverage": "partial",
       "status": "ok",
       "readStatus": "ok",
@@ -4720,7 +4509,7 @@
       "coverage": "partial",
       "posts": 200,
       "matchingPosts": 2,
-      "checkedAt": "2026-11-29T09:20:30.945958+00:00",
+      "checkedAt": "2026-11-29T17:59:05.985980+00:00",
       "lastPostAt": "2026-11-29T12:05:06+03:00",
       "url": "https://newsrostov.ru/rss.xml",
       "note": "Перепечатки УРСВ с документом и сообщения с авторством администрации Шахт"
@@ -4731,8 +4520,8 @@
       "readStatus": "ok",
       "coverage": "partial",
       "posts": 200,
-      "matchingPosts": 3,
-      "checkedAt": "2026-11-29T09:20:30.945958+00:00",
+      "matchingPosts": 2,
+      "checkedAt": "2026-11-29T17:59:05.985980+00:00",
       "lastPostAt": "2026-11-29T12:04:47+03:00",
       "url": "https://news-don.ru/rss.xml",
       "note": "Перепечатки УРСВ с документом и сообщения с авторством администрации Шахт"
@@ -5311,28 +5100,6 @@
       "source": "Администрация города Шахты — перепечатка",
       "sourceId": "repost_don",
       "mirror": "news-don.ru"
-    },
-    {
-      "id": "oursv/1835",
-      "publishedAt": "2026-11-13T19:00:35+03:00",
-      "text": "Филиал \"Шахтинский\" сообщает:\nРаботы завершены\nПричина\nВ 18-30 час. аварийно-ремонтные работы по адресу: ул. Тимирязева, д.2 завершены. Водоснабжение восстановлено.\nАдреса:\nг Шахты, ул Тимирязева\nг Шахты, ул Песчаная\nг Шахты, ул Севанская\nг Шахты, Ямской пер\nг Шахты, пер Крутой Спуск\nг Шахты, Фестивальный пер\nг Шахты, ул Минусинская\nг Шахты, ул Стрельникова\nг Шахты, ул Мехлесхоз\nг Шахты, Кутовой пер\nПодробнее: https://rovodokanal.ru/emergency-alerts/1835",
-      "url": "https://newsrostov.ru/society/2026/11/13/606325.html",
-      "officialUrl": "https://rovodokanal.ru/emergency-alerts/1835",
-      "origin": "verified_repost",
-      "source": "ГУП РО УРСВ — перепечатка",
-      "sourceId": "repost_rostov",
-      "mirror": "newsrostov.ru"
-    },
-    {
-      "id": "oursv/1834",
-      "publishedAt": "2026-11-13T18:02:00+03:00",
-      "text": "Филиал \"Шахтинский\" сообщает:\nВажная информация\nПричина\nВ связи с увеличением объёма аварийно-ремонтных работ по адресу: ул. Тимирязева, д. 2 планируемое время завершения увеличено до 20-00 час. 13.11.2026 г.\nАдреса:\nг Шахты, ул Тимирязева\nг Шахты, ул Песчаная\nг Шахты, ул Севанская\nг Шахты, Ямской пер\nг Шахты, пер Крутой Спуск\nг Шахты, Фестивальный пер\nг Шахты, ул Минусинская\nг Шахты, ул Стрельникова\nг Шахты, ул Мехлесхоз\nг Шахты, Кутовой пер\nПодробнее: https://rovodokanal.ru/emergency-alerts/1834",
-      "url": "https://newsrostov.ru/society/2026/11/13/606304.html",
-      "officialUrl": "https://rovodokanal.ru/emergency-alerts/1834",
-      "origin": "verified_repost",
-      "source": "ГУП РО УРСВ — перепечатка",
-      "sourceId": "repost_rostov",
-      "mirror": "newsrostov.ru"
     }
   ],
   "serviceArchive": []
