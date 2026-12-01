@@ -32311,6 +32311,13 @@
       "provider": "OpenStreetMap",
       "api": "https://overpass-api.de/api/interpreter",
       "note": "Улица из объявления. Не координаты аварии."
+    },
+    "пер:куйбышева 8-18 а": {
+      "timestamp": 1796123382.998015,
+      "segments": [],
+      "provider": "OpenStreetMap",
+      "api": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+      "note": "Улица из объявления. Не координаты аварии."
     }
   }
 }
