@@ -6730,7 +6730,7 @@
       "note": "Улица из объявления. Не координаты аварии."
     },
     "ул:звездная": {
-      "timestamp": 1795897894.17955,
+      "timestamp": 1796298184.942815,
       "segments": [],
       "provider": "OpenStreetMap",
       "api": "https://overpass-api.de/api/interpreter",
@@ -6886,14 +6886,14 @@
       "note": "Улица из объявления. Не координаты аварии."
     },
     "пер:вольный 2-8 а": {
-      "timestamp": 1795897894.17955,
+      "timestamp": 1796298184.942815,
       "segments": [],
       "provider": "OpenStreetMap",
       "api": "https://overpass-api.de/api/interpreter",
       "note": "Улица из объявления. Не координаты аварии."
     },
     "пер:мастеровой 7-7 а": {
-      "timestamp": 1795897894.17955,
+      "timestamp": 1796298184.942815,
       "segments": [],
       "provider": "OpenStreetMap",
       "api": "https://overpass-api.de/api/interpreter",
@@ -32299,7 +32299,7 @@
       "note": "Улица из объявления. Не координаты аварии."
     },
     "ул:парижской коммуны 7-15, 2 а-": {
-      "timestamp": 1795897894.17955,
+      "timestamp": 1796298184.942815,
       "segments": [],
       "provider": "OpenStreetMap",
       "api": "https://overpass-api.de/api/interpreter",
@@ -32313,10 +32313,10 @@
       "note": "Улица из объявления. Не координаты аварии."
     },
     "пер:куйбышева 8-18 а": {
-      "timestamp": 1796123382.998015,
+      "timestamp": 1796298184.942815,
       "segments": [],
       "provider": "OpenStreetMap",
-      "api": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+      "api": "https://overpass-api.de/api/interpreter",
       "note": "Улица из объявления. Не координаты аварии."
     }
   }
