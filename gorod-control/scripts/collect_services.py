@@ -17,6 +17,7 @@ from service_events import mchs_posts, power_posts
 from city_utility import collect_city
 from rss_water import RSS_URLS
 from public_rss import fetch as fetch_rss
+from mchs_backup import REGIONAL_FEED, regional_warnings
 
 OUTPUT=Path(__file__).resolve().parents[1]/'data'/'water.json'
 MCHS='https://61.mchs.gov.ru/deyatelnost/press-centr/operativnaya-informaciya/rss'
@@ -26,9 +27,9 @@ POWER_PLAN='https://donenergo.ru/grafik-otklyucheniy/61/1/'
 USER_AGENT='Mozilla/5.0 (compatible; ShakhtyCityControl/0.6; official-source-monitor)'
 UTC=timezone.utc
 
-def fetch(url,timeout=15,maxbytes=6_000_000):
+def fetch(url,timeout=15,maxbytes=6_000_000,context=None):
     req=Request(url,headers={'User-Agent':USER_AGENT,'Accept':'application/xml,text/xml,text/html,*/*'})
-    with urlopen(req,timeout=timeout) as resp:
+    with urlopen(req,timeout=timeout,context=context) as resp:
         if resp.status!=200:raise RuntimeError('HTTP '+str(resp.status))
         return resp.read(maxbytes)
 
@@ -62,7 +63,7 @@ def collect_power(now):
         if not existing or len(event['description'])>len(existing['description']):by_id[event['id']]=event
     return list(by_id.values()),states
 
-def collect_mchs(now):
+def collect_mchs_rss(now):
     try:
         raw=fetch_rss(MCHS,timeout=18)
         root=ET.fromstring(raw)
@@ -84,6 +85,18 @@ def collect_mchs(now):
         print('MCHS ERROR',str(exc)[:160])
         return [],source('mchs','error',MCHS,posts=0,note='Не удалось получить официальный RSS МЧС: '+str(exc)[:120])
 
+def collect_mchs(now):
+    events, status = collect_mchs_rss(now)
+    if status['status'] == 'ok':
+        return events, status
+    try:
+        backup = json.loads(fetch(REGIONAL_FEED, timeout=15, maxbytes=8_000_000))
+        return regional_warnings(backup, now)
+    except (ValueError, KeyError, TypeError, OSError) as exc:
+        status['note'] += '; резерв МЧС не подтверждён: ' + str(exc)[:120]
+        return events, status
+
+
 def collect_gas(now):
     """Explicitly partial until a dated, machine-readable address feed is verified."""
     try:
@@ -99,7 +112,12 @@ def collect_gas(now):
 
 def collect_power_planned():
     try:
-        body=fetch(POWER_PLAN,timeout=9,maxbytes=100000).decode('utf-8','replace')
+        context=ssl.create_default_context()
+        intermediate=OUTPUT.parents[1]/'direct-v09'/'globalsign-intermediate.pem'
+        context.load_verify_locations(cafile=str(intermediate))
+        if hasattr(ssl,'VERIFY_X509_PARTIAL_CHAIN'):
+            context.verify_flags &= ~ssl.VERIFY_X509_PARTIAL_CHAIN
+        body=fetch(POWER_PLAN,timeout=12,maxbytes=100000,context=context).decode('utf-8','replace')
         if not re.search(r'отключени|Донэнерго',body,re.I):raise RuntimeError('No planned outage text')
         return source('power_planned','partial',POWER_PLAN,posts=0,
             note='Страница читается, но таблица отключений по улицам пока не разобрана')
@@ -122,6 +140,8 @@ def main():
     fresh=power+mchs+municipal
     by_id={x['id']:x for x in fresh if x.get('id')}
     for item in known:
+        if item.get('category') == 'mchs' and (mchs_state.get('transport') == 'regional_max' or item.get('origin') == 'regional_max'):
+            continue
         if item.get('id') in by_id or item.get('category') not in ('power','mchs','gas'):continue
         try:
             p=datetime.fromisoformat(item['publishedAt'])

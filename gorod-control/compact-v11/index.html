@@ -413,7 +413,13 @@ function applyFeed(data){
     if(e.category==='power')return powerSourceAccepted(e,by);
     const url=String(e.url||'');
     if(e.category==='gas')return e.sourceId==='gas_city'&&e.origin==='official_city_post'&&/^https:\/\/t\.me\/admshakhty\/\d+$/.test(url)&&freshSource(by.gas_city);
-    if(e.category==='mchs')return e.sourceId==='mchs'&&freshSource(by.mchs)&&url.startsWith('https://61.mchs.gov.ru/deyatelnost/press-centr/operativnaya-informaciya/')&&(e.scope==='city'||e.scope==='region');
+    if(e.category==='mchs'){
+      if(e.sourceId!=='mchs'||!freshSource(by.mchs)||!['city','region'].includes(e.scope))return false;
+      if(by.mchs.transport==='regional_max'){
+        return e.origin==='regional_max'&&e.status==='active'&&Date.parse(e.end)>Date.now()&&/^https:\/\/max\.ru\/id6164228703_gos(?:\/[A-Za-z0-9_-]+)?\/?$/.test(url);
+      }
+      return url.startsWith('https://61.mchs.gov.ru/deyatelnost/press-centr/operativnaya-informaciya/');
+    }
     return false;
   }).map(e=>{
     const sid=e.category==='water'?waterSourceId(e):e.category==='power'?powerSourceId(e):null;
@@ -442,7 +448,8 @@ function renderSources(){
       st?.status==='partial'?'Неполная проверка':
       st?.status==='error'?'Нет автоматического доступа':'Подключение не завершено';
     if(st?.status==='partial'||st?.status==='error')status+=' · '+(st.note||'Адресные сведения недоступны');
-    return '<a class="source" href="'+s.url+'" target="_blank" rel="noopener noreferrer" title="'+escapeHtml(st?.note||s.detail)+'">'+
+    const link=s.id==='mchs'&&st?.transport==='regional_max'?'https://max.ru/id6164228703_gos':s.url;
+    return '<a class="source" href="'+link+'" target="_blank" rel="noopener noreferrer" title="'+escapeHtml(st?.note||s.detail)+'">'+
       '<span class="source-icon">'+s.icon+'</span><span class="source-main"><strong>'+escapeHtml(s.name)+
       '</strong><small>'+escapeHtml(status)+'</small></span><span class="arrow">↗</span></a>';
   }).join('');
