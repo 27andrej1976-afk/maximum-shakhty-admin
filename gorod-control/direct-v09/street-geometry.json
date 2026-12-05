@@ -24286,10 +24286,10 @@
       "note": "Улица из объявления. Не координаты аварии."
     },
     "пер:кропоткина": {
-      "timestamp": 1794671087.640736,
+      "timestamp": 1796445726.271746,
       "segments": [],
       "provider": "OpenStreetMap",
-      "api": "https://overpass-api.de/api/interpreter",
+      "api": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
       "note": "Улица из объявления. Не координаты аварии."
     },
     "ул:титова": {
@@ -28479,10 +28479,10 @@
       "note": "Улица из объявления. Не координаты аварии."
     },
     "пер:декабрьский 47 а-85, 38 а-": {
-      "timestamp": 1795051696.654969,
+      "timestamp": 1796445726.271746,
       "segments": [],
       "provider": "OpenStreetMap",
-      "api": "https://overpass-api.de/api/interpreter",
+      "api": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
       "note": "Улица из объявления. Не координаты аварии."
     },
     "пер:западный": {
@@ -32805,6 +32805,153 @@
       "segments": [],
       "provider": "OpenStreetMap",
       "api": "https://overpass-api.de/api/interpreter",
+      "note": "Улица из объявления. Не координаты аварии."
+    },
+    "ул:кулибина": {
+      "timestamp": 1796445726.271746,
+      "segments": [
+        {
+          "osmId": 66249736,
+          "line": [
+            [
+              47.7325936,
+              40.287103
+            ],
+            [
+              47.7332631,
+              40.2890371
+            ],
+            [
+              47.7336182,
+              40.2900628
+            ],
+            [
+              47.7339319,
+              40.2909149
+            ],
+            [
+              47.7346434,
+              40.2928472
+            ]
+          ]
+        },
+        {
+          "osmId": 399119966,
+          "line": [
+            [
+              47.7347585,
+              40.2930803
+            ],
+            [
+              47.7352504,
+              40.2953413
+            ]
+          ]
+        }
+      ],
+      "provider": "OpenStreetMap",
+      "api": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+      "note": "Улица из объявления. Не координаты аварии."
+    },
+    "ул:10 лет октября": {
+      "timestamp": 1796445726.271746,
+      "segments": [],
+      "provider": "OpenStreetMap",
+      "api": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+      "note": "Улица из объявления. Не координаты аварии."
+    },
+    "ул:полюсная": {
+      "timestamp": 1796445726.271746,
+      "segments": [
+        {
+          "osmId": 66648940,
+          "line": [
+            [
+              47.7662722,
+              40.3149746
+            ],
+            [
+              47.7646041,
+              40.3161728
+            ],
+            [
+              47.7633269,
+              40.3169868
+            ]
+          ]
+        }
+      ],
+      "provider": "OpenStreetMap",
+      "api": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+      "note": "Улица из объявления. Не координаты аварии."
+    },
+    "ул:жданова": {
+      "timestamp": 1796445726.271746,
+      "segments": [
+        {
+          "osmId": 66649001,
+          "line": [
+            [
+              47.7658617,
+              40.3134785
+            ],
+            [
+              47.7641448,
+              40.3146428
+            ],
+            [
+              47.76258,
+              40.3157185
+            ]
+          ]
+        }
+      ],
+      "provider": "OpenStreetMap",
+      "api": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+      "note": "Улица из объявления. Не координаты аварии."
+    },
+    "пер:добрынинский": {
+      "timestamp": 1796445726.271746,
+      "segments": [
+        {
+          "osmId": 66648979,
+          "line": [
+            [
+              47.7632155,
+              40.3117318
+            ],
+            [
+              47.7636732,
+              40.313162
+            ],
+            [
+              47.7641448,
+              40.3146428
+            ],
+            [
+              47.7646041,
+              40.3161728
+            ],
+            [
+              47.7653991,
+              40.318576
+            ],
+            [
+              47.7656696,
+              40.3195325
+            ]
+          ]
+        }
+      ],
+      "provider": "OpenStreetMap",
+      "api": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+      "note": "Улица из объявления. Не координаты аварии."
+    },
+    "ул:текстильный проезд": {
+      "timestamp": 1796445726.271746,
+      "segments": [],
+      "provider": "OpenStreetMap",
+      "api": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
       "note": "Улица из объявления. Не координаты аварии."
     }
   }
