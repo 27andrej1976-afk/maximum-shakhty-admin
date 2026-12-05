@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-05T13:52:37.899208+00:00",
-  "status": "cached",
+  "generatedAt": "2026-12-05T21:52:38.551531+00:00",
+  "status": "unavailable",
   "source": "© OpenStreetMap contributors · ODbL",
   "sourceUrl": "https://www.openstreetmap.org/copyright",
   "events": {
@@ -8093,5 +8093,6 @@
       "fullText": "г. Шахты\nул. Текстильная 21, 25, 31\n07.12.26 13=00 — 07.12.26 16=00\nТехническое обслуживание оборудования ТП-342\n",
       "note": "Подсвечены улицы, указанные в сообщении. Это не точные границы отключения и не координаты поломки."
     }
-  }
+  },
+  "error": "HTTPError: HTTP Error 504: Gateway Time-out; HTTPError: HTTP Error 502: Bad Gateway"
 }

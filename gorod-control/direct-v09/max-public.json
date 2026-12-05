@@ -1,23 +1,23 @@
 {
-  "checkedAt": "2026-12-05T13:52:31.649274+00:00",
+  "checkedAt": "2026-12-05T21:52:33.894279+00:00",
   "sources": [
     {
       "id": "max_city",
       "url": "https://max.ru/shakhtygorod",
-      "checkedAt": "2026-12-05T13:52:31.649274+00:00",
+      "checkedAt": "2026-12-05T21:52:33.894279+00:00",
       "status": "ok",
       "readStatus": "ok",
       "coverage": "partial",
       "transport": "max_user_session",
       "posts": 100,
       "matchingPosts": 84,
-      "lastPostAt": "2026-12-05T12:00:05.043000+00:00",
+      "lastPostAt": "2026-12-05T14:45:17.851000+00:00",
       "note": "Прочитано через пользовательскую сессию MAX: до 100 последних публикаций. Полнота не гарантируется."
     },
     {
       "id": "max_water",
       "url": "https://max.ru/id6167110467_gos",
-      "checkedAt": "2026-12-05T13:52:31.649274+00:00",
+      "checkedAt": "2026-12-05T21:52:33.894279+00:00",
       "status": "ok",
       "readStatus": "ok",
       "coverage": "partial",
@@ -30,14 +30,14 @@
     {
       "id": "max_power",
       "url": "https://max.ru/id6163089292_biz",
-      "checkedAt": "2026-12-05T13:52:31.649274+00:00",
+      "checkedAt": "2026-12-05T21:52:33.894279+00:00",
       "status": "ok",
       "readStatus": "ok",
       "coverage": "partial",
       "transport": "max_user_session",
       "posts": 100,
-      "matchingPosts": 84,
-      "lastPostAt": "2026-12-05T07:07:26.460000+00:00",
+      "matchingPosts": 78,
+      "lastPostAt": "2026-12-05T19:37:10.827000+00:00",
       "note": "Прочитано через пользовательскую сессию MAX: до 100 последних публикаций. Полнота не гарантируется."
     }
   ],
@@ -644,17 +644,6 @@
       "officialUrl": "https://max.ru/id6167110467_gos",
       "sourceId": "max_water",
       "source": "ГУП РО «УРСВ»",
-      "origin": "official_max",
-      "transport": "max_user_session"
-    },
-    {
-      "id": "max_power/117644691544880505",
-      "publishedAt": "2026-11-19T19:12:12.606000+00:00",
-      "text": "г. Шахты, в 22:02 произошло технологическое нарушение в сети 10 кВ, что привело к частичному отключению потребителей в границах: ул. Маяковского, ул. К. Маркса, ул. Чернышевского,  ул. Орджоникидзе, ул. Чернокозова, ул. Тимирязева, ул. Черняховского, ул. Рылеева, ул. Мусоргского, пер. Мясокомбинатовский.\n\nОриентировочное время восстановления электроснабжения в течение 3 часов.\n\n***Напоминаем, что электроснабжение будет возобновлено без предупреждения!",
-      "url": "https://max.ru/id6163089292_biz",
-      "officialUrl": "https://max.ru/id6163089292_biz",
-      "sourceId": "max_power",
-      "source": "АО Донэнерго · отключения",
       "origin": "official_max",
       "transport": "max_user_session"
     },
