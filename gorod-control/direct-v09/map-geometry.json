@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-07T11:44:21.888468+00:00",
-  "status": "updated",
+  "generatedAt": "2026-12-08T00:51:49.658594+00:00",
+  "status": "unavailable",
   "source": "© OpenStreetMap contributors · ODbL",
   "sourceUrl": "https://www.openstreetmap.org/copyright",
   "events": {
@@ -7909,5 +7909,6 @@
       "fullText": "г. Шахты\nпер. Артемовский 51-71, 48-68;\nул. Маяковского 100-126;\nпер. 1 Милиционный 143-151, 104-112\n09.12.26 09=00 — 09.12.26 16=00\nРаботы для исключения аварийных ситуаций на оборудовании  ТП-186 Л-2\n",
       "note": "Подсвечены улицы, указанные в сообщении. Это не точные границы отключения и не координаты поломки."
     }
-  }
+  },
+  "error": "HTTPError: HTTP Error 504: Gateway Time-out; URLError: <urlopen error [Errno 101] Network is unreachable>"
 }
