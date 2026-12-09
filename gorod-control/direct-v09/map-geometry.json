@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-09T07:14:46.577634+00:00",
-  "status": "cached",
+  "generatedAt": "2026-12-09T22:32:51.714607+00:00",
+  "status": "unavailable",
   "source": "© OpenStreetMap contributors · ODbL",
   "sourceUrl": "https://www.openstreetmap.org/copyright",
   "events": {
@@ -5133,5 +5133,6 @@
       "fullText": "г. Шахты\nпер. Луговой 94-114;\nул. Садовая 39-65;\nпросп. Чернокозова 148;\nпер. 1 Милиционный 129-141, 90-102\n11.12.26 09=00 — 11.12.26 16=00\nРаботы для исключения аварийных ситуаций на оборудовании  ТП-186 Л-1\n",
       "note": "Подсвечены улицы, указанные в сообщении. Это не точные границы отключения и не координаты поломки."
     }
-  }
+  },
+  "error": "HTTPError: HTTP Error 504: Gateway Timeout; HTTPError: HTTP Error 502: Bad Gateway"
 }
