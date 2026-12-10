@@ -6723,7 +6723,7 @@
       "note": "Улица из объявления. Не координаты аварии."
     },
     "пер:1 милиционный": {
-      "timestamp": 1796730561.597461,
+      "timestamp": 1796899587.232498,
       "segments": [],
       "provider": "OpenStreetMap",
       "api": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
@@ -33643,7 +33643,7 @@
       "note": "Улица из объявления. Не координаты аварии."
     },
     "пер:артемовский": {
-      "timestamp": 1796730561.597461,
+      "timestamp": 1796899587.232498,
       "segments": [],
       "provider": "OpenStreetMap",
       "api": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
