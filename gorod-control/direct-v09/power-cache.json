@@ -1,55 +1,6 @@
 {
   "events": [
     {
-      "id": "power-direct-166e8708f95d358a74",
-      "category": "power",
-      "kind": "planned",
-      "status": "unconfirmed",
-      "sourceId": "power_direct",
-      "source": "Донэнерго · официальный график ШМЭС",
-      "origin": "official_site",
-      "url": "https://donenergo.ru/grafik-otklyucheniy/61/1/",
-      "officialUrl": "https://donenergo.ru/grafik-otklyucheniy/61/1/",
-      "publishedAt": null,
-      "observedAt": "2026-12-10T10:46:22.075233+00:00",
-      "start": "2026-12-09T09:00:00+03:00",
-      "end": "2026-12-09T16:00:00+03:00",
-      "startBasis": "explicit",
-      "endBasis": "scheduled",
-      "title": "Плановое отключение электричества",
-      "description": "Работы для исключения аварийных ситуаций на оборудовании ТП-186 Л-2",
-      "fullText": "г. Шахты\nпер. Артемовский 51-71, 48-68;\nул. Маяковского 100-126;\nпер. 1 Милиционный 143-151, 104-112\n09.12.26 09=00 — 09.12.26 16=00\nРаботы для исключения аварийных ситуаций на оборудовании  ТП-186 Л-2\n",
-      "affected": [
-        {
-          "street": "пер. Артемовский",
-          "houses": [
-            "51-71",
-            "48-68"
-          ]
-        },
-        {
-          "street": "ул. Маяковского",
-          "houses": [
-            "100-126"
-          ]
-        },
-        {
-          "street": "пер. 1 Милиционный",
-          "houses": [
-            "143-151",
-            "104-112"
-          ]
-        }
-      ],
-      "unmappedAreaText": [],
-      "requiresReview": false,
-      "point": null,
-      "precision": "street",
-      "lastConfirmedAt": "2026-12-10T10:46:22.075233+00:00",
-      "retainUntil": "2026-12-11T04:00:00+03:00",
-      "retained": false
-    },
-    {
       "id": "power-direct-da89f689de04713faf",
       "category": "power",
       "kind": "planned",
@@ -60,7 +11,7 @@
       "url": "https://donenergo.ru/grafik-otklyucheniy/61/1/",
       "officialUrl": "https://donenergo.ru/grafik-otklyucheniy/61/1/",
       "publishedAt": null,
-      "observedAt": "2026-12-10T10:46:22.075233+00:00",
+      "observedAt": "2026-12-11T03:58:31.759678+00:00",
       "start": "2026-12-11T09:00:00+03:00",
       "end": "2026-12-11T16:00:00+03:00",
       "startBasis": "explicit",
@@ -99,7 +50,90 @@
       "requiresReview": false,
       "point": null,
       "precision": "street",
-      "lastConfirmedAt": "2026-12-10T10:46:22.075233+00:00",
+      "lastConfirmedAt": "2026-12-11T03:58:31.759678+00:00",
+      "retainUntil": "2026-12-13T04:00:00+03:00",
+      "retained": false
+    },
+    {
+      "id": "power-direct-7f4f4514bd71593dc5",
+      "category": "power",
+      "kind": "planned",
+      "status": "active",
+      "sourceId": "power_direct",
+      "source": "Донэнерго · официальный график ШМЭС",
+      "origin": "official_site",
+      "url": "https://donenergo.ru/grafik-otklyucheniy/61/1/",
+      "officialUrl": "https://donenergo.ru/grafik-otklyucheniy/61/1/",
+      "publishedAt": null,
+      "observedAt": "2026-12-11T03:58:31.759678+00:00",
+      "start": "2026-12-11T09:00:00+03:00",
+      "end": "2026-12-11T16:00:00+03:00",
+      "startBasis": "explicit",
+      "endBasis": "scheduled",
+      "title": "Плановое отключение электричества",
+      "description": "Работы для исключения аварийных ситуаций на оборудовании ТП-344",
+      "fullText": "г. Шахты\nул. Текстильная 41-49\n11.12.26 09=00 — 11.12.26 16=00\nРаботы для исключения аварийных ситуаций на оборудовании  ТП-344\n",
+      "affected": [
+        {
+          "street": "ул. Текстильная",
+          "houses": [
+            "41-49"
+          ]
+        }
+      ],
+      "unmappedAreaText": [],
+      "requiresReview": false,
+      "point": null,
+      "precision": "street",
+      "lastConfirmedAt": "2026-12-11T03:58:31.759678+00:00",
+      "retainUntil": "2026-12-13T04:00:00+03:00",
+      "retained": false
+    },
+    {
+      "id": "power-direct-989b4c1bebae5b8142",
+      "category": "power",
+      "kind": "planned",
+      "status": "active",
+      "sourceId": "power_direct",
+      "source": "Донэнерго · официальный график ШМЭС",
+      "origin": "official_site",
+      "url": "https://donenergo.ru/grafik-otklyucheniy/61/1/",
+      "officialUrl": "https://donenergo.ru/grafik-otklyucheniy/61/1/",
+      "publishedAt": null,
+      "observedAt": "2026-12-11T03:58:31.759678+00:00",
+      "start": "2026-12-11T13:00:00+03:00",
+      "end": "2026-12-11T16:00:00+03:00",
+      "startBasis": "explicit",
+      "endBasis": "scheduled",
+      "title": "Плановое отключение электричества",
+      "description": "Работы для исключения аварийных ситуаций на оборудовании ТП-317",
+      "fullText": "г. Шахты\nпер. Братский 3-27;\nпер. Серафимовича 45-49, 28-48;\nул. Фабричная 1-23\n11.12.26 13=00 — 11.12.26 16=00\nРаботы для исключения аварийных ситуаций на оборудовании  ТП-317\n",
+      "affected": [
+        {
+          "street": "пер. Братский",
+          "houses": [
+            "3-27"
+          ]
+        },
+        {
+          "street": "пер. Серафимовича",
+          "houses": [
+            "45-49",
+            "28-48"
+          ]
+        },
+        {
+          "street": "ул. Фабричная",
+          "houses": [
+            "1-23"
+          ]
+        }
+      ],
+      "unmappedAreaText": [],
+      "requiresReview": false,
+      "point": null,
+      "precision": "street",
+      "lastConfirmedAt": "2026-12-11T03:58:31.759678+00:00",
       "retainUntil": "2026-12-13T04:00:00+03:00",
       "retained": false
     }

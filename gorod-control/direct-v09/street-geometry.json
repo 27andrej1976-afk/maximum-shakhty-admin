@@ -33648,6 +33648,61 @@
       "provider": "OpenStreetMap",
       "api": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
       "note": "Улица из объявления. Не координаты аварии."
+    },
+    "пер:братский": {
+      "timestamp": 1796961517.542559,
+      "segments": [],
+      "provider": "OpenStreetMap",
+      "api": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+      "note": "Улица из объявления. Не координаты аварии."
+    },
+    "пер:серафимовича": {
+      "timestamp": 1796961517.542559,
+      "segments": [],
+      "provider": "OpenStreetMap",
+      "api": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+      "note": "Улица из объявления. Не координаты аварии."
+    },
+    "ул:фабричная": {
+      "timestamp": 1796961517.542559,
+      "segments": [
+        {
+          "osmId": 399724950,
+          "line": [
+            [
+              47.726836,
+              40.2002743
+            ],
+            [
+              47.726626,
+              40.2004227
+            ],
+            [
+              47.7264608,
+              40.2006069
+            ],
+            [
+              47.7261085,
+              40.2010896
+            ],
+            [
+              47.7258548,
+              40.2014975
+            ],
+            [
+              47.7252179,
+              40.2026132
+            ],
+            [
+              47.7250057,
+              40.2030145
+            ]
+          ]
+        }
+      ],
+      "provider": "OpenStreetMap",
+      "api": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+      "note": "Улица из объявления. Не координаты аварии."
     }
   }
 }
