@@ -33705,21 +33705,21 @@
       "note": "Улица из объявления. Не координаты аварии."
     },
     "пер:амурский": {
-      "timestamp": 1797021800.03086,
+      "timestamp": 1797179763.75489,
       "segments": [],
       "provider": "OpenStreetMap",
       "api": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
       "note": "Улица из объявления. Не координаты аварии."
     },
     "пер:белгородский": {
-      "timestamp": 1797021800.03086,
+      "timestamp": 1797179763.75489,
       "segments": [],
       "provider": "OpenStreetMap",
       "api": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
       "note": "Улица из объявления. Не координаты аварии."
     },
     "пер:хомякова": {
-      "timestamp": 1797021800.03086,
+      "timestamp": 1797179763.75489,
       "segments": [],
       "provider": "OpenStreetMap",
       "api": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
@@ -33755,7 +33755,7 @@
       "note": "Улица из объявления. Не координаты аварии."
     },
     "ул:текстильная 27 а, г": {
-      "timestamp": 1797021800.03086,
+      "timestamp": 1797179763.75489,
       "segments": [],
       "provider": "OpenStreetMap",
       "api": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
