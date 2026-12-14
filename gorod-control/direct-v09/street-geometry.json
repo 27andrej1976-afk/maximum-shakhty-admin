@@ -6730,10 +6730,10 @@
       "note": "Улица из объявления. Не координаты аварии."
     },
     "ул:звездная": {
-      "timestamp": 1796401397.533456,
+      "timestamp": 1797230987.43466,
       "segments": [],
       "provider": "OpenStreetMap",
-      "api": "https://overpass-api.de/api/interpreter",
+      "api": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
       "note": "Улица из объявления. Не координаты аварии."
     },
     "ул:парижской коммуны": {
