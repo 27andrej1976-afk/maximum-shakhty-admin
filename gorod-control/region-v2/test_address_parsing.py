@@ -51,6 +51,47 @@ class AddressParsingTests(unittest.TestCase):
         points=load_offline_points(ROOT/NAME,self.index)
         self.assertTrue(all(a['id'] in points for a in plan['addresses']))
 
+    def test_water_pressure_by_direction_preserves_six_affected_streets(self):
+        streets=['Кошевого','Волкова','Платова','Университетская','Кирова','Минутная']
+        text=('В городе Шахты с 9 часов из-за ремонта на ул. Кошевого, 27 '
+              'снижено давление холодного водоснабжения по направлениям:\n'
+              + '\n'.join('ул.'+street for street in streets)
+              + '\nОриентировочное время завершения работ – до 17.00, 15 декабря.')
+        plan=self.t.propose({'text':text,'publishedAt':'2026-12-15T09:49:00+03:00'},
+                            {'categories':['water']})
+        self.assertEqual(plan['state'],'incident')
+        self.assertEqual(plan['title'],'Снижение давления · Шахты')
+        self.assertEqual([a['label'] for a in plan['addresses']],['ул. '+street for street in streets])
+        self.assertEqual(plan['unresolvedAddresses'],[])
+        self.assertEqual(plan['start'],'2026-12-15T09:00:00+03:00')
+        self.assertEqual(plan['end'],'2026-12-15T17:00:00+03:00')
+
+    def test_water_pressure_night_notice_keeps_date_and_unresolved_address(self):
+        text=('В Шахтах запланированы работы на водоводе\n'
+              'С 21.00, 15 декабря будет снижено давление в направлении следующих районов улиц:\n'
+              '▫️ пер. Енисейский\n▫️ пр-кт. Красной Армии\n▫️ ул. Цуканова\n'
+              'Ориентировочное время завершения работ – 06.00, 16 декабря.\n'
+              'Организован подвоз воды. Диспетчерская на ул. Кирова.')
+        source={'categories':['water']}
+        post={'text':text,'publishedAt':'2026-12-15T13:51:00+03:00'}
+        plan=self.t.propose(post,source)
+        self.assertEqual(plan['state'],'incident')
+        self.assertEqual(plan['title'],'Плановое снижение давления · Шахты')
+        self.assertEqual([a['label'] for a in plan['addresses']],
+                         ['пер. Енисейский','пр-кт Красной Армии'])
+        self.assertEqual(plan['unresolvedAddresses'],['ул. Цуканова'])
+        self.assertEqual(plan['start'],'2026-12-15T21:00:00+03:00')
+        self.assertEqual(plan['end'],'2026-12-16T06:00:00+03:00')
+        unclear=dict(post,text=text.replace('С 21.00, 15 декабря ',''))
+        self.assertEqual(self.t.propose(unclear,source)['state'],'pending')
+        utility=dict(post,text=text.replace('С 21.00, 15 декабря','С 21-00 час. 15.12.2026')
+                     .replace('в направлении следующих районов улиц:','🗺️ Адреса:')
+                     .replace('06.00, 16 декабря','06-00 ч. 16.12.26'))
+        utility_plan=self.t.propose(utility,source)
+        self.assertEqual(utility_plan['state'],'incident')
+        for field in ('start','end','addresses','unresolvedAddresses'):
+            self.assertEqual(utility_plan[field],plan[field])
+
     def test_address_only_amendment_preserves_original_hash_and_expiry(self):
         real.RealPipelineTests.setUpClass();case=real.RealPipelineTests();case.setUp()
         try:
