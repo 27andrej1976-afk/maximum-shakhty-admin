@@ -35029,6 +35029,45 @@
       "provider": "OpenStreetMap",
       "api": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
       "note": "Улица из объявления. Не координаты аварии."
+    },
+    "ул:текстильная 31, 37, 37 а": {
+      "timestamp": 1797451094.087537,
+      "segments": [],
+      "provider": "OpenStreetMap",
+      "api": "https://overpass-api.de/api/interpreter",
+      "note": "Улица из объявления. Не координаты аварии."
+    },
+    "ул:2 донецкая": {
+      "timestamp": 1797451094.087537,
+      "segments": [],
+      "provider": "OpenStreetMap",
+      "api": "https://overpass-api.de/api/interpreter",
+      "note": "Улица из объявления. Не координаты аварии."
+    },
+    "пер:гайдара": {
+      "timestamp": 1797451094.087537,
+      "segments": [
+        {
+          "osmId": 372702806,
+          "line": [
+            [
+              47.6896065,
+              40.2122862
+            ],
+            [
+              47.6901758,
+              40.2123164
+            ],
+            [
+              47.6910461,
+              40.2123504
+            ]
+          ]
+        }
+      ],
+      "provider": "OpenStreetMap",
+      "api": "https://overpass-api.de/api/interpreter",
+      "note": "Улица из объявления. Не координаты аварии."
     }
   }
 }
