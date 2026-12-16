@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "checkedAt": "2026-12-15T16:51:47.207338+00:00",
+  "checkedAt": "2026-12-16T07:50:12.066852+00:00",
   "events": [
     {
       "id": "water-city-repost-1bd6a99c6a36bbd9da49",
@@ -27,7 +27,7 @@
       "requiresReview": true,
       "noticeId": "city-repost/1bd6a99c6a36bbd9da49",
       "category": "water",
-      "status": "active",
+      "status": "unconfirmed",
       "revision": 1,
       "evidence": [
         "https://news-don.ru/other/2026/12/15/163576.html"
@@ -66,7 +66,7 @@
       "requiresReview": true,
       "noticeId": "city-repost/858c1ae68365308da4ab",
       "category": "water",
-      "status": "active",
+      "status": "unconfirmed",
       "revision": 1,
       "evidence": [
         "https://newsrostov.ru/society/2026/12/15/618518.html"
@@ -1936,7 +1936,7 @@
       "requiresReview": true,
       "noticeId": "city-repost/1bd6a99c6a36bbd9da49",
       "category": "water",
-      "status": "active",
+      "status": "unconfirmed",
       "revision": 1,
       "evidence": [
         "https://news-don.ru/other/2026/12/15/163576.html"
@@ -1975,7 +1975,7 @@
       "requiresReview": true,
       "noticeId": "city-repost/858c1ae68365308da4ab",
       "category": "water",
-      "status": "active",
+      "status": "unconfirmed",
       "revision": 1,
       "evidence": [
         "https://newsrostov.ru/society/2026/12/15/618518.html"
@@ -3530,71 +3530,52 @@
   "sources": [
     {
       "id": "city",
-      "status": "ok",
+      "status": "stale",
       "posts": 17,
       "matchingPosts": 3,
       "lastPostAt": "2026-12-08T21:22:48+00:00",
       "url": "https://t.me/s/admshakhty",
       "note": "Публичные публикации администрации Шахт",
-      "checkedAt": "2026-12-15T16:51:34.501752+00:00"
+      "checkedAt": "2026-12-16T07:48:19.361973+00:00"
     },
     {
       "id": "water_kvu",
       "url": "https://kvu.su/utilities/rss.xml",
-      "checkedAt": "2026-12-15T16:51:34.501752+00:00",
+      "checkedAt": "2026-12-16T07:48:19.361973+00:00",
       "coverage": "partial",
-      "status": "ok",
-      "readStatus": "ok",
-      "posts": 10,
-      "matchingPosts": 1,
-      "lastPostAt": "2026-12-13T10:02:37+03:00",
-      "note": "Публикации СМИ об отключениях воды; не прямая лента водоканала"
+      "status": "error",
+      "posts": 0,
+      "note": "Не удалось прочитать RSS КВУ: The read operation timed out"
     },
     {
       "id": "repost_rostov",
-      "status": "ok",
-      "readStatus": "ok",
-      "coverage": "partial",
-      "posts": 200,
-      "matchingPosts": 1,
-      "checkedAt": "2026-12-15T16:51:34.501752+00:00",
-      "lastPostAt": "2026-12-15T14:01:12+03:00",
+      "status": "error",
+      "posts": 0,
       "url": "https://newsrostov.ru/rss.xml",
-      "note": "Перепечатки УРСВ с документом и сообщения с авторством администрации Шахт"
+      "note": "<urlopen error timed out>",
+      "checkedAt": "2026-12-16T07:48:19.361973+00:00"
     },
     {
       "id": "repost_don",
-      "status": "ok",
-      "readStatus": "ok",
-      "coverage": "partial",
-      "posts": 200,
-      "matchingPosts": 1,
-      "checkedAt": "2026-12-15T16:51:34.501752+00:00",
-      "lastPostAt": "2026-12-15T13:57:57+03:00",
+      "status": "error",
+      "posts": 0,
       "url": "https://news-don.ru/rss.xml",
-      "note": "Перепечатки УРСВ с документом и сообщения с авторством администрации Шахт"
+      "note": "<urlopen error timed out>",
+      "checkedAt": "2026-12-16T07:48:19.361973+00:00"
     },
     {
       "id": "power_repost_rostov",
-      "status": "partial",
+      "status": "error",
       "url": "https://newsrostov.ru/rss.xml",
-      "readStatus": "ok",
-      "coverage": "partial",
-      "posts": 200,
-      "matchingPosts": 0,
-      "lastPostAt": null,
-      "note": "Перепечатки сообщений Донэнерго через MAX / администрацию; не полная лента отключений"
+      "posts": 0,
+      "note": "Нет доступа к RSS: <urlopen error timed out>"
     },
     {
       "id": "power_repost_don",
-      "status": "partial",
+      "status": "error",
       "url": "https://news-don.ru/rss.xml",
-      "readStatus": "ok",
-      "coverage": "partial",
-      "posts": 200,
-      "matchingPosts": 0,
-      "lastPostAt": null,
-      "note": "Перепечатки сообщений Донэнерго через MAX / администрацию; не полная лента отключений"
+      "posts": 0,
+      "note": "Нет доступа к RSS: <urlopen error timed out>"
     },
     {
       "id": "power_city",
@@ -3639,7 +3620,7 @@
       "status": "error",
       "url": "https://61.mchs.gov.ru/deyatelnost/press-centr/operativnaya-informaciya/rss",
       "posts": 0,
-      "note": "Не удалось получить официальный RSS МЧС: <urlopen error timed out>; резерв МЧС не подтверждён: <urlopen error _ssl.c:994: The handshake operation timed out>"
+      "note": "Не удалось получить официальный RSS МЧС: <urlopen error timed out>; резерв МЧС не подтверждён: <urlopen error timed out>"
     }
   ],
   "archive": [
