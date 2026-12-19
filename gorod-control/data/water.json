@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "checkedAt": "2026-12-19T20:29:03.398410+00:00",
+  "checkedAt": "2026-12-19T23:24:36.263637+00:00",
   "events": [
     {
       "id": "water-city-repost-ad4c602ec58abfe8487c",
@@ -464,15 +464,15 @@
     },
     {
       "id": "water-oursv-2173",
-      "publishedAt": "2026-12-19T18:22:03+03:00",
+      "publishedAt": "2026-12-19T18:21:17+03:00",
       "kind": "emergency",
-      "start": "2026-12-19T18:22:03+03:00",
+      "start": "2026-12-19T18:21:17+03:00",
       "end": "2026-12-19T22:00:00+03:00",
       "startBasis": "publication",
       "endBasis": "estimated",
       "resolvedAt": null,
       "workSite": "ул горбунова д.12а время выполнения продлевается|",
-      "url": "https://newsrostov.ru/other/2026/12/19/620398.html",
+      "url": "https://news-don.ru/society/2026/12/19/165118.html",
       "officialUrl": "https://rovodokanal.ru/emergency-alerts/2173",
       "source": "ГУП РО УРСВ — перепечатка",
       "origin": "verified_repost",
@@ -518,8 +518,8 @@
       ],
       "zones": [],
       "unmappedAreaText": [],
-      "sourceId": "repost_rostov",
-      "mirror": "newsrostov.ru",
+      "sourceId": "repost_don",
+      "mirror": "news-don.ru",
       "reviewRequired": false,
       "requiresReview": false,
       "noticeId": "oursv/2173",
@@ -527,7 +527,7 @@
       "status": "unconfirmed",
       "revision": 1,
       "evidence": [
-        "https://newsrostov.ru/other/2026/12/19/620398.html"
+        "https://news-don.ru/society/2026/12/19/165118.html"
       ],
       "updates": [
         "oursv/2173"
@@ -2983,15 +2983,15 @@
     },
     {
       "id": "water-oursv-2173",
-      "publishedAt": "2026-12-19T18:22:03+03:00",
+      "publishedAt": "2026-12-19T18:21:17+03:00",
       "kind": "emergency",
-      "start": "2026-12-19T18:22:03+03:00",
+      "start": "2026-12-19T18:21:17+03:00",
       "end": "2026-12-19T22:00:00+03:00",
       "startBasis": "publication",
       "endBasis": "estimated",
       "resolvedAt": null,
       "workSite": "ул горбунова д.12а время выполнения продлевается|",
-      "url": "https://newsrostov.ru/other/2026/12/19/620398.html",
+      "url": "https://news-don.ru/society/2026/12/19/165118.html",
       "officialUrl": "https://rovodokanal.ru/emergency-alerts/2173",
       "source": "ГУП РО УРСВ — перепечатка",
       "origin": "verified_repost",
@@ -3037,8 +3037,8 @@
       ],
       "zones": [],
       "unmappedAreaText": [],
-      "sourceId": "repost_rostov",
-      "mirror": "newsrostov.ru",
+      "sourceId": "repost_don",
+      "mirror": "news-don.ru",
       "reviewRequired": false,
       "requiresReview": false,
       "noticeId": "oursv/2173",
@@ -3046,7 +3046,7 @@
       "status": "unconfirmed",
       "revision": 1,
       "evidence": [
-        "https://newsrostov.ru/other/2026/12/19/620398.html"
+        "https://news-don.ru/society/2026/12/19/165118.html"
       ],
       "updates": [
         "oursv/2173"
@@ -5321,15 +5321,15 @@
     },
     {
       "id": "oursv/2173",
-      "publishedAt": "2026-12-19T18:22:03+03:00",
+      "publishedAt": "2026-12-19T18:21:17+03:00",
       "kind": "emergency",
-      "start": "2026-12-19T18:22:03+03:00",
+      "start": "2026-12-19T18:21:17+03:00",
       "end": "2026-12-19T22:00:00+03:00",
       "startBasis": "publication",
       "endBasis": "estimated",
       "resolvedAt": null,
       "workSite": "ул горбунова д.12а время выполнения продлевается|",
-      "url": "https://newsrostov.ru/other/2026/12/19/620398.html",
+      "url": "https://news-don.ru/society/2026/12/19/165118.html",
       "officialUrl": "https://rovodokanal.ru/emergency-alerts/2173",
       "source": "ГУП РО УРСВ — перепечатка",
       "origin": "verified_repost",
@@ -5375,8 +5375,8 @@
       ],
       "zones": [],
       "unmappedAreaText": [],
-      "sourceId": "repost_rostov",
-      "mirror": "newsrostov.ru",
+      "sourceId": "repost_don",
+      "mirror": "news-don.ru",
       "reviewRequired": false,
       "requiresReview": false
     }
@@ -5394,12 +5394,12 @@
       "lastPostAt": "2026-12-08T21:22:48+00:00",
       "url": "https://t.me/s/admshakhty",
       "note": "Публичные публикации администрации Шахт",
-      "checkedAt": "2026-12-19T20:28:53.103487+00:00"
+      "checkedAt": "2026-12-19T23:24:25.233865+00:00"
     },
     {
       "id": "water_kvu",
       "url": "https://kvu.su/utilities/rss.xml",
-      "checkedAt": "2026-12-19T20:28:53.103487+00:00",
+      "checkedAt": "2026-12-19T23:24:25.233865+00:00",
       "coverage": "partial",
       "status": "ok",
       "readStatus": "ok",
@@ -5413,10 +5413,10 @@
       "status": "ok",
       "readStatus": "ok",
       "coverage": "partial",
-      "posts": 200,
-      "matchingPosts": 2,
-      "checkedAt": "2026-12-19T20:28:53.103487+00:00",
-      "lastPostAt": "2026-12-19T18:22:03+03:00",
+      "posts": 192,
+      "matchingPosts": 0,
+      "checkedAt": "2026-12-19T23:24:25.233865+00:00",
+      "lastPostAt": null,
       "url": "https://newsrostov.ru/rss.xml",
       "note": "Перепечатки УРСВ с документом и сообщения с авторством администрации Шахт"
     },
@@ -5427,7 +5427,7 @@
       "coverage": "partial",
       "posts": 200,
       "matchingPosts": 2,
-      "checkedAt": "2026-12-19T20:28:53.103487+00:00",
+      "checkedAt": "2026-12-19T23:24:25.233865+00:00",
       "lastPostAt": "2026-12-19T18:21:17+03:00",
       "url": "https://news-don.ru/rss.xml",
       "note": "Перепечатки УРСВ с документом и сообщения с авторством администрации Шахт"
@@ -5438,7 +5438,7 @@
       "url": "https://newsrostov.ru/rss.xml",
       "readStatus": "ok",
       "coverage": "partial",
-      "posts": 200,
+      "posts": 192,
       "matchingPosts": 0,
       "lastPostAt": null,
       "note": "Перепечатки сообщений Донэнерго через MAX / администрацию; не полная лента отключений"
@@ -5499,7 +5499,7 @@
       "coverage": "partial",
       "transport": "regional_max",
       "url": "https://max.ru/id6164228703_gos",
-      "checkedAt": "2026-12-19T20:29:31.089000+00:00",
+      "checkedAt": "2026-12-19T23:23:06.991000+00:00",
       "matchingPosts": 0,
       "note": "Основная RSS-лента МЧС недоступна или устарела. Резерв — официальный канал МЧС в MAX через «Дон под контролем». Показаны проверенные предупреждения для Шахт и всей области. Охват частичный."
     }
@@ -5507,14 +5507,14 @@
   "archive": [
     {
       "id": "oursv/2173",
-      "publishedAt": "2026-12-19T18:22:03+03:00",
+      "publishedAt": "2026-12-19T18:21:17+03:00",
       "text": "Филиал \"Шахтинский\" сообщает:\nВажная информация\nПричина\nВ связи с увеличением объема аварийно-ремонтных работ по адресу: ул.Горбунова д.12а время выполнения продлевается.\nАдреса:\nг Шахты, пер Фучика\nг Шахты, ул Горбунова\nг Шахты, ул Заводская\nг Шахты, ул Космическая\nг Шахты, Кислородный пер\nг Шахты, ул Тракторная\nг Шахты, Туркменский пер\nг Шахты, ул Камышина\nг Шахты, ул Объединенная\nПодробности\nОриентировочное время завершения работ 22-00 час. 19.12.2026г. Подвоз воды будет осуществляться по заявкам абонентов. Телефон диспетчерской службы ГУП РО УРСВ 88632855777(многоканальный) .\nПодробнее: https://rovodokanal.ru/emergency-alerts/2173",
-      "url": "https://newsrostov.ru/other/2026/12/19/620398.html",
+      "url": "https://news-don.ru/society/2026/12/19/165118.html",
       "officialUrl": "https://rovodokanal.ru/emergency-alerts/2173",
       "origin": "verified_repost",
       "source": "ГУП РО УРСВ — перепечатка",
-      "sourceId": "repost_rostov",
-      "mirror": "newsrostov.ru"
+      "sourceId": "repost_don",
+      "mirror": "news-don.ru"
     },
     {
       "id": "kvu/c94914a77cf2ca78012e/0",

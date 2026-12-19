@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-19T20:30:28.986197+00:00",
+  "generatedAt": "2026-12-19T23:26:05.530351+00:00",
   "status": "unavailable",
   "source": "© OpenStreetMap contributors · ODbL",
   "sourceUrl": "https://www.openstreetmap.org/copyright",
@@ -6701,5 +6701,5 @@
       "note": "Подсвечены улицы, указанные в сообщении. Это не точные границы отключения и не координаты поломки."
     }
   },
-  "error": "TimeoutError: The read operation timed out; HTTPError: HTTP Error 502: Bad Gateway"
+  "error": "HTTPError: HTTP Error 504: Gateway Time-out; TimeoutError: The read operation timed out"
 }
