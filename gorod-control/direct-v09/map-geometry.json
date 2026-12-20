@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-20T20:11:06.558701+00:00",
-  "status": "unavailable",
+  "generatedAt": "2026-12-20T23:40:57.674341+00:00",
+  "status": "updated",
   "source": "© OpenStreetMap contributors · ODbL",
   "sourceUrl": "https://www.openstreetmap.org/copyright",
   "events": {
@@ -9203,6 +9203,5 @@
       "fullText": "г. Шахты\nпросп. Клименко 21-25;\nул. Шевченко 98-100\n21.12.26 13=00 — 21.12.26 16=00\nРаботы для исключения аварийных ситуаций на оборудовании  ТП-106\n",
       "note": "Подсвечены улицы, указанные в сообщении. Это не точные границы отключения и не координаты поломки."
     }
-  },
-  "error": "HTTPError: HTTP Error 504: Gateway Time-out; TimeoutError: The read operation timed out"
+  }
 }
