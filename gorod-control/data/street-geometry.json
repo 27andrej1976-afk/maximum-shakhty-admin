@@ -23320,6 +23320,38 @@
       "provider": "OpenStreetMap",
       "api": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
       "note": "Улица из объявления. Не координаты аварии."
+    },
+    "ул:новогодняя": {
+      "timestamp": 1797754972.962284,
+      "segments": [
+        {
+          "osmId": 66040042,
+          "line": [
+            [
+              47.7161732,
+              40.2126957
+            ],
+            [
+              47.7154332,
+              40.2144021
+            ],
+            [
+              47.7140083,
+              40.2176265
+            ]
+          ]
+        }
+      ],
+      "provider": "OpenStreetMap",
+      "api": "https://overpass-api.de/api/interpreter",
+      "note": "Улица из объявления. Не координаты аварии."
+    },
+    "просп:карла-маркса": {
+      "timestamp": 1797754972.962284,
+      "segments": [],
+      "provider": "OpenStreetMap",
+      "api": "https://overpass-api.de/api/interpreter",
+      "note": "Улица из объявления. Не координаты аварии."
     }
   }
 }
