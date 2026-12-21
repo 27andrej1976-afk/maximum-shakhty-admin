@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "checkedAt": "2026-12-21T07:25:19.918058+00:00",
+  "checkedAt": "2026-12-21T17:08:21.056272+00:00",
   "events": [
     {
       "id": "water-city-repost-0a0dbe497b6afe436914",
@@ -5275,25 +5275,28 @@
       "lastPostAt": "2026-12-08T21:22:48+00:00",
       "url": "https://t.me/s/admshakhty",
       "note": "Публичные публикации администрации Шахт",
-      "checkedAt": "2026-12-21T07:24:28.424663+00:00"
+      "checkedAt": "2026-12-21T17:08:02.745399+00:00"
     },
     {
       "id": "water_kvu",
       "url": "https://kvu.su/utilities/rss.xml",
-      "checkedAt": "2026-12-21T07:24:28.424663+00:00",
+      "checkedAt": "2026-12-21T17:08:02.745399+00:00",
       "coverage": "partial",
-      "status": "error",
-      "posts": 0,
-      "note": "Не удалось прочитать RSS КВУ: The read operation timed out"
+      "status": "ok",
+      "readStatus": "ok",
+      "posts": 10,
+      "matchingPosts": 1,
+      "lastPostAt": "2026-12-19T11:11:11+03:00",
+      "note": "Публикации СМИ об отключениях воды; не прямая лента водоканала"
     },
     {
       "id": "repost_rostov",
       "status": "ok",
       "readStatus": "ok",
       "coverage": "partial",
-      "posts": 192,
+      "posts": 200,
       "matchingPosts": 0,
-      "checkedAt": "2026-12-21T07:24:28.424663+00:00",
+      "checkedAt": "2026-12-21T17:08:02.745399+00:00",
       "lastPostAt": null,
       "url": "https://newsrostov.ru/rss.xml",
       "note": "Перепечатки УРСВ с документом и сообщения с авторством администрации Шахт"
@@ -5304,9 +5307,9 @@
       "readStatus": "ok",
       "coverage": "partial",
       "posts": 200,
-      "matchingPosts": 1,
-      "checkedAt": "2026-12-21T07:24:28.424663+00:00",
-      "lastPostAt": "2026-12-21T09:31:10+03:00",
+      "matchingPosts": 0,
+      "checkedAt": "2026-12-21T17:08:02.745399+00:00",
+      "lastPostAt": null,
       "url": "https://news-don.ru/rss.xml",
       "note": "Перепечатки УРСВ с документом и сообщения с авторством администрации Шахт"
     },
@@ -5316,7 +5319,7 @@
       "url": "https://newsrostov.ru/rss.xml",
       "readStatus": "ok",
       "coverage": "partial",
-      "posts": 192,
+      "posts": 200,
       "matchingPosts": 0,
       "lastPostAt": null,
       "note": "Перепечатки сообщений Донэнерго через MAX / администрацию; не полная лента отключений"
@@ -5377,7 +5380,7 @@
       "coverage": "partial",
       "transport": "regional_max",
       "url": "https://max.ru/id6164228703_gos",
-      "checkedAt": "2026-12-21T07:21:50.852000+00:00",
+      "checkedAt": "2026-12-21T17:05:14.235000+00:00",
       "matchingPosts": 0,
       "note": "Основная RSS-лента МЧС недоступна или устарела. Резерв — официальный канал МЧС в MAX через «Дон под контролем». Показаны проверенные предупреждения для Шахт и всей области. Охват частичный."
     }
