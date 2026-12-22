@@ -36059,7 +36059,7 @@
       "note": "Улица из объявления. Не координаты аварии."
     },
     "ул:садовая 29 а": {
-      "timestamp": 1797810057.674341,
+      "timestamp": 1797904181.609631,
       "segments": [],
       "provider": "OpenStreetMap",
       "api": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
@@ -36208,10 +36208,10 @@
       "note": "Улица из объявления. Не координаты аварии."
     },
     "просп:карла-маркса": {
-      "timestamp": 1797765344.444696,
+      "timestamp": 1797904181.609631,
       "segments": [],
       "provider": "OpenStreetMap",
-      "api": "https://overpass-api.de/api/interpreter",
+      "api": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
       "note": "Улица из объявления. Не координаты аварии."
     },
     "ул:волкова": {
@@ -37126,6 +37126,101 @@
       ],
       "provider": "OpenStreetMap",
       "api": "https://overpass-api.de/api/interpreter",
+      "note": "Улица из объявления. Не координаты аварии."
+    },
+    "пер:черняховского": {
+      "timestamp": 1797904181.609631,
+      "segments": [
+        {
+          "osmId": 66040356,
+          "line": [
+            [
+              47.6970642,
+              40.1881319
+            ],
+            [
+              47.6976412,
+              40.1886871
+            ],
+            [
+              47.6983029,
+              40.1893938
+            ],
+            [
+              47.6992029,
+              40.1903172
+            ],
+            [
+              47.7000904,
+              40.1912123
+            ]
+          ]
+        }
+      ],
+      "provider": "OpenStreetMap",
+      "api": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+      "note": "Улица из объявления. Не координаты аварии."
+    },
+    "ул:мусоргского": {
+      "timestamp": 1797904181.609631,
+      "segments": [
+        {
+          "osmId": 66654251,
+          "line": [
+            [
+              47.6984152,
+              40.1853826
+            ],
+            [
+              47.6970642,
+              40.1881319
+            ],
+            [
+              47.6957691,
+              40.1907293
+            ]
+          ]
+        },
+        {
+          "osmId": 98818653,
+          "line": [
+            [
+              47.6923837,
+              40.1976977
+            ],
+            [
+              47.6918679,
+              40.1987101
+            ],
+            [
+              47.6911736,
+              40.2001969
+            ]
+          ]
+        },
+        {
+          "osmId": 439366498,
+          "line": [
+            [
+              47.6930336,
+              40.1960257
+            ],
+            [
+              47.6925176,
+              40.1970603
+            ]
+          ]
+        }
+      ],
+      "provider": "OpenStreetMap",
+      "api": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+      "note": "Улица из объявления. Не координаты аварии."
+    },
+    "ул:тимерязева": {
+      "timestamp": 1797904181.609631,
+      "segments": [],
+      "provider": "OpenStreetMap",
+      "api": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
       "note": "Улица из объявления. Не координаты аварии."
     }
   }
