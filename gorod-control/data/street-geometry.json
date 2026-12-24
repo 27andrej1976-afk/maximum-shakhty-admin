@@ -3670,10 +3670,10 @@
       "note": "Улица из объявления. Не координаты аварии."
     },
     "ул:объединенная": {
-      "timestamp": 1798022914.633591,
+      "timestamp": 1798130944.113029,
       "segments": [],
       "provider": "OpenStreetMap",
-      "api": "https://overpass-api.de/api/interpreter",
+      "api": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
       "note": "Улица из объявления. Не координаты аварии."
     },
     "ул:володарского": {
@@ -23315,10 +23315,10 @@
       "note": "Улица из объявления. Не координаты аварии."
     },
     "ул:фучика": {
-      "timestamp": 1798022914.633591,
+      "timestamp": 1798130944.113029,
       "segments": [],
       "provider": "OpenStreetMap",
-      "api": "https://overpass-api.de/api/interpreter",
+      "api": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
       "note": "Улица из объявления. Не координаты аварии."
     },
     "ул:новогодняя": {
@@ -25205,10 +25205,10 @@
       "note": "Улица из объявления. Не координаты аварии."
     },
     "ул:шахтерская": {
-      "timestamp": 1798022914.633591,
+      "timestamp": 1798130944.113029,
       "segments": [],
       "provider": "OpenStreetMap",
-      "api": "https://overpass-api.de/api/interpreter",
+      "api": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
       "note": "Улица из объявления. Не координаты аварии."
     },
     "ул:станиславского": {
