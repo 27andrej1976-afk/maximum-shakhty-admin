@@ -37831,6 +37831,77 @@
       "provider": "OpenStreetMap",
       "api": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
       "note": "Улица из объявления. Не координаты аварии."
+    },
+    "ул:фадеева": {
+      "timestamp": 1798098624.005407,
+      "segments": [],
+      "provider": "OpenStreetMap",
+      "api": "https://overpass-api.de/api/interpreter",
+      "note": "Улица из объявления. Не координаты аварии."
+    },
+    "пер:л.чайкиной": {
+      "timestamp": 1798098624.005407,
+      "segments": [],
+      "provider": "OpenStreetMap",
+      "api": "https://overpass-api.de/api/interpreter",
+      "note": "Улица из объявления. Не координаты аварии."
+    },
+    "пер:корчагина": {
+      "timestamp": 1798098624.005407,
+      "segments": [
+        {
+          "osmId": 66256858,
+          "line": [
+            [
+              47.7186866,
+              40.2941546
+            ],
+            [
+              47.7203534,
+              40.292809
+            ],
+            [
+              47.7220626,
+              40.2914052
+            ]
+          ]
+        }
+      ],
+      "provider": "OpenStreetMap",
+      "api": "https://overpass-api.de/api/interpreter",
+      "note": "Улица из объявления. Не координаты аварии."
+    },
+    "пер:дружбы": {
+      "timestamp": 1798098624.005407,
+      "segments": [
+        {
+          "osmId": 66256798,
+          "line": [
+            [
+              47.7223788,
+              40.2922708
+            ],
+            [
+              47.7206798,
+              40.2936867
+            ],
+            [
+              47.7190157,
+              40.2950364
+            ]
+          ]
+        }
+      ],
+      "provider": "OpenStreetMap",
+      "api": "https://overpass-api.de/api/interpreter",
+      "note": "Улица из объявления. Не координаты аварии."
+    },
+    "пер:тропинина": {
+      "timestamp": 1798098624.005407,
+      "segments": [],
+      "provider": "OpenStreetMap",
+      "api": "https://overpass-api.de/api/interpreter",
+      "note": "Улица из объявления. Не координаты аварии."
     }
   }
 }
