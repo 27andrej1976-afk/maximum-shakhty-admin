@@ -6737,10 +6737,10 @@
       "note": "Улица из объявления. Не координаты аварии."
     },
     "ул:парижской коммуны": {
-      "timestamp": 1794886908.971491,
+      "timestamp": 1798126772.25045,
       "segments": [],
       "provider": "OpenStreetMap",
-      "api": "https://overpass-api.de/api/interpreter",
+      "api": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
       "note": "Улица из объявления. Не координаты аварии."
     },
     "ул:энгельса": {
@@ -11131,7 +11131,7 @@
       "note": "Улица из объявления. Не координаты аварии."
     },
     "ул:объединенная": {
-      "timestamp": 1798012544.61764,
+      "timestamp": 1798126772.25045,
       "segments": [],
       "provider": "OpenStreetMap",
       "api": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
@@ -18282,7 +18282,7 @@
       "note": "Улица из объявления. Не координаты аварии."
     },
     "пер:муравьева": {
-      "timestamp": 1798012544.61764,
+      "timestamp": 1798126772.25045,
       "segments": [],
       "provider": "OpenStreetMap",
       "api": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
@@ -19215,7 +19215,7 @@
       "note": "Улица из объявления. Не координаты аварии."
     },
     "ул:шахтерская": {
-      "timestamp": 1798012544.61764,
+      "timestamp": 1798126772.25045,
       "segments": [],
       "provider": "OpenStreetMap",
       "api": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
@@ -36176,7 +36176,7 @@
       "note": "Улица из объявления. Не координаты аварии."
     },
     "ул:фучика": {
-      "timestamp": 1798012544.61764,
+      "timestamp": 1798126772.25045,
       "segments": [],
       "provider": "OpenStreetMap",
       "api": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
@@ -37217,7 +37217,7 @@
       "note": "Улица из объявления. Не координаты аварии."
     },
     "ул:тимерязева": {
-      "timestamp": 1798012544.61764,
+      "timestamp": 1798126772.25045,
       "segments": [],
       "provider": "OpenStreetMap",
       "api": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
@@ -37901,6 +37901,142 @@
       "segments": [],
       "provider": "OpenStreetMap",
       "api": "https://overpass-api.de/api/interpreter",
+      "note": "Улица из объявления. Не координаты аварии."
+    },
+    "ул:латугина": {
+      "timestamp": 1798126772.25045,
+      "segments": [
+        {
+          "osmId": 672651332,
+          "line": [
+            [
+              47.7747154,
+              40.2867197
+            ],
+            [
+              47.7747188,
+              40.2864723
+            ],
+            [
+              47.7747147,
+              40.2838993
+            ],
+            [
+              47.7747126,
+              40.2837624
+            ],
+            [
+              47.774705,
+              40.2804536
+            ],
+            [
+              47.7747834,
+              40.2796218
+            ]
+          ]
+        }
+      ],
+      "provider": "OpenStreetMap",
+      "api": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+      "note": "Улица из объявления. Не координаты аварии."
+    },
+    "пер:есенина": {
+      "timestamp": 1798126772.25045,
+      "segments": [
+        {
+          "osmId": 381719025,
+          "line": [
+            [
+              47.781052,
+              40.2836826
+            ],
+            [
+              47.781537,
+              40.281291
+            ],
+            [
+              47.7816638,
+              40.281081
+            ]
+          ]
+        },
+        {
+          "osmId": 381719027,
+          "line": [
+            [
+              47.782057,
+              40.2772001
+            ],
+            [
+              47.7818289,
+              40.27835
+            ],
+            [
+              47.7816106,
+              40.2793224
+            ],
+            [
+              47.7818234,
+              40.2795377
+            ]
+          ]
+        }
+      ],
+      "provider": "OpenStreetMap",
+      "api": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+      "note": "Улица из объявления. Не координаты аварии."
+    },
+    "пер:мясокомбинатовский": {
+      "timestamp": 1798126772.25045,
+      "segments": [
+        {
+          "osmId": 66040159,
+          "line": [
+            [
+              47.7062483,
+              40.191097
+            ],
+            [
+              47.7039507,
+              40.1887284
+            ],
+            [
+              47.7023255,
+              40.1869159
+            ]
+          ]
+        }
+      ],
+      "provider": "OpenStreetMap",
+      "api": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+      "note": "Улица из объявления. Не координаты аварии."
+    },
+    "пер:мясокомбинатовский тупик": {
+      "timestamp": 1798126772.25045,
+      "segments": [
+        {
+          "osmId": 400307804,
+          "line": [
+            [
+              47.7035966,
+              40.1894219
+            ],
+            [
+              47.7024869,
+              40.1882348
+            ]
+          ]
+        }
+      ],
+      "provider": "OpenStreetMap",
+      "api": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+      "note": "Улица из объявления. Не координаты аварии."
+    },
+    "ул:дачная 139, 110-110 д": {
+      "timestamp": 1798126772.25045,
+      "segments": [],
+      "provider": "OpenStreetMap",
+      "api": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
       "note": "Улица из объявления. Не координаты аварии."
     }
   }
