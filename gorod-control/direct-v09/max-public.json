@@ -1,43 +1,43 @@
 {
-  "checkedAt": "2026-12-24T15:39:27.233868+00:00",
+  "checkedAt": "2026-12-24T20:56:35.339117+00:00",
   "sources": [
     {
       "id": "max_city",
       "url": "https://max.ru/shakhtygorod",
-      "checkedAt": "2026-12-24T15:39:27.233868+00:00",
+      "checkedAt": "2026-12-24T20:56:35.339117+00:00",
       "status": "ok",
       "readStatus": "ok",
       "coverage": "partial",
       "transport": "max_user_session",
       "posts": 100,
-      "matchingPosts": 78,
+      "matchingPosts": 77,
       "lastPostAt": "2026-12-24T13:26:53.811000+00:00",
       "note": "Прочитано через пользовательскую сессию MAX: до 100 последних публикаций. Полнота не гарантируется."
     },
     {
       "id": "max_water",
       "url": "https://max.ru/id6167110467_gos",
-      "checkedAt": "2026-12-24T15:39:27.233868+00:00",
+      "checkedAt": "2026-12-24T20:56:35.339117+00:00",
       "status": "ok",
       "readStatus": "ok",
       "coverage": "partial",
       "transport": "max_user_session",
       "posts": 100,
       "matchingPosts": 100,
-      "lastPostAt": "2026-12-24T14:05:41.992000+00:00",
+      "lastPostAt": "2026-12-24T17:01:08.429000+00:00",
       "note": "Прочитано через пользовательскую сессию MAX: до 100 последних публикаций. Полнота не гарантируется."
     },
     {
       "id": "max_power",
       "url": "https://max.ru/id6163089292_biz",
-      "checkedAt": "2026-12-24T15:39:27.233868+00:00",
+      "checkedAt": "2026-12-24T20:56:35.339117+00:00",
       "status": "ok",
       "readStatus": "ok",
       "coverage": "partial",
       "transport": "max_user_session",
       "posts": 100,
       "matchingPosts": 87,
-      "lastPostAt": "2026-12-24T13:24:22.843000+00:00",
+      "lastPostAt": "2026-12-24T20:41:47.414000+00:00",
       "note": "Прочитано через пользовательскую сессию MAX: до 100 последних публикаций. Полнота не гарантируется."
     }
   ],
