@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "checkedAt": "2026-12-24T21:38:58.320374+00:00",
+  "checkedAt": "2026-12-25T01:55:56.737801+00:00",
   "events": [
     {
       "id": "water-city-repost-bd4d0f42d4d5a74afedb",
@@ -5578,19 +5578,16 @@
       "lastPostAt": "2026-12-22T06:06:05+00:00",
       "url": "https://t.me/s/admshakhty",
       "note": "Публичные публикации администрации Шахт",
-      "checkedAt": "2026-12-24T21:38:52.359140+00:00"
+      "checkedAt": "2026-12-25T01:55:11.458891+00:00"
     },
     {
       "id": "water_kvu",
       "url": "https://kvu.su/utilities/rss.xml",
-      "checkedAt": "2026-12-24T21:38:52.359140+00:00",
+      "checkedAt": "2026-12-25T01:55:11.458891+00:00",
       "coverage": "partial",
-      "status": "ok",
-      "readStatus": "ok",
-      "posts": 10,
-      "matchingPosts": 0,
-      "lastPostAt": null,
-      "note": "Публикации СМИ об отключениях воды; не прямая лента водоканала"
+      "status": "error",
+      "posts": 0,
+      "note": "Не удалось прочитать RSS КВУ: <urlopen error timed out>"
     },
     {
       "id": "repost_rostov",
@@ -5599,7 +5596,7 @@
       "coverage": "partial",
       "posts": 96,
       "matchingPosts": 0,
-      "checkedAt": "2026-12-24T21:38:52.359140+00:00",
+      "checkedAt": "2026-12-25T01:55:11.458891+00:00",
       "lastPostAt": null,
       "url": "https://newsrostov.ru/rss.xml",
       "note": "Перепечатки УРСВ с документом и сообщения с авторством администрации Шахт"
@@ -5611,7 +5608,7 @@
       "coverage": "partial",
       "posts": 200,
       "matchingPosts": 1,
-      "checkedAt": "2026-12-24T21:38:52.359140+00:00",
+      "checkedAt": "2026-12-25T01:55:11.458891+00:00",
       "lastPostAt": "2026-12-24T13:25:16+03:00",
       "url": "https://news-don.ru/rss.xml",
       "note": "Перепечатки УРСВ с документом и сообщения с авторством администрации Шахт"
@@ -5683,7 +5680,7 @@
       "coverage": "partial",
       "transport": "regional_max",
       "url": "https://max.ru/id6164228703_gos",
-      "checkedAt": "2026-12-24T21:37:49.363000+00:00",
+      "checkedAt": "2026-12-25T01:52:07.936000+00:00",
       "matchingPosts": 0,
       "note": "Основная RSS-лента МЧС недоступна или устарела. Резерв — официальный канал МЧС в MAX через «Дон под контролем». Показаны проверенные предупреждения для Шахт и всей области. Охват частичный."
     }
