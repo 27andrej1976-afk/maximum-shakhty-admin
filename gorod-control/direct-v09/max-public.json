@@ -1,10 +1,10 @@
 {
-  "checkedAt": "2026-12-25T20:39:40.987794+00:00",
+  "checkedAt": "2026-12-26T00:40:55.781183+00:00",
   "sources": [
     {
       "id": "max_city",
       "url": "https://max.ru/shakhtygorod",
-      "checkedAt": "2026-12-25T20:39:40.987794+00:00",
+      "checkedAt": "2026-12-26T00:40:55.781183+00:00",
       "status": "ok",
       "readStatus": "ok",
       "coverage": "partial",
@@ -17,20 +17,20 @@
     {
       "id": "max_water",
       "url": "https://max.ru/id6167110467_gos",
-      "checkedAt": "2026-12-25T20:39:40.987794+00:00",
+      "checkedAt": "2026-12-26T00:40:55.781183+00:00",
       "status": "ok",
       "readStatus": "ok",
       "coverage": "partial",
       "transport": "max_user_session",
       "posts": 100,
       "matchingPosts": 100,
-      "lastPostAt": "2026-12-25T16:35:07.509000+00:00",
+      "lastPostAt": "2026-12-25T23:10:08.811000+00:00",
       "note": "Прочитано через пользовательскую сессию MAX: до 100 последних публикаций. Полнота не гарантируется."
     },
     {
       "id": "max_power",
       "url": "https://max.ru/id6163089292_biz",
-      "checkedAt": "2026-12-25T20:39:40.987794+00:00",
+      "checkedAt": "2026-12-26T00:40:55.781183+00:00",
       "status": "ok",
       "readStatus": "ok",
       "coverage": "partial",
@@ -347,28 +347,6 @@
       "officialUrl": "https://max.ru/shakhtygorod",
       "sourceId": "max_city",
       "source": "Администрация города Шахты",
-      "origin": "official_max",
-      "transport": "max_user_session"
-    },
-    {
-      "id": "max_water/117801967296921558",
-      "publishedAt": "2026-12-17T13:49:30.131000+00:00",
-      "text": "Филиал \"Шахтинский\" сообщает:\n\n⚠️ Работы завершены\n\n🔧 Причина\nВ 16-45 час.  17.12.2026г. аварийно-восстановительные работы на трубопроводе по адресу:  ул Театральная д. 38Б завершены. Водоснабжение восстановлено.\n\n🗺️ Адреса:\nг Шахты, ул Баррикадная\nг Шахты, ул Бульварная\nг Шахты, ул Театральная\n\n🔗 Подробнее: https://rovodokanal.ru/emergency-alerts/2157",
-      "url": "https://max.ru/id6167110467_gos",
-      "officialUrl": "https://max.ru/id6167110467_gos",
-      "sourceId": "max_water",
-      "source": "ГУП РО «УРСВ»",
-      "origin": "official_max",
-      "transport": "max_user_session"
-    },
-    {
-      "id": "max_water/117802187289999166",
-      "publishedAt": "2026-12-17T14:45:26.959000+00:00",
-      "text": "Филиал \"Шахтинский\" сообщает:\n\n⚠️ Работы завершены\n\n🔧 Причина\nВ 17-40 час. 17.12.2026г. аварийно-восстановительные работы на трубопроводе по адресу: пер. Курчатова д. 140 завершены. Водоснабжение восстановлено.\n\n🗺️ Адреса:\nг Шахты, ул Темерницкая\nг Шахты, Камчатский пер\nг Шахты, пер Курчатова\nг Шахты, пер Радищева\nг Шахты, пер Булавина\nг Шахты, пер Щаденко\nг Шахты, ул Юный Спартак\nг Шахты, ул Смидовича\nг Шахты, ул Одесская\nг Шахты, пер Куйбышева\n\n🔗 Подробнее: https://rovodokanal.ru/emergency-alerts/2158",
-      "url": "https://max.ru/id6167110467_gos",
-      "officialUrl": "https://max.ru/id6167110467_gos",
-      "sourceId": "max_water",
-      "source": "ГУП РО «УРСВ»",
       "origin": "official_max",
       "transport": "max_user_session"
     },
