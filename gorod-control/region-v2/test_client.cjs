@@ -34,3 +34,10 @@ assert.equal(P.streetLines(outlined).length,2,'disconnected street fragments mus
 assert.equal(P.streetLines({...outlined,streetGeometryVerified:false}).length,0);
 assert.equal(P.streetLines({...outlined,streetGeometry:{type:'MultiLineString',coordinates:[[[47.70,40.21],[47.71,40.22]]]}}).length,0,'swapped coordinates must not draw');
 assert.equal(P.streetLines({...outlined,streetGeometry:{type:'MultiLineString',coordinates:[Array(4097).fill([40.21,47.70])]}}).length,0,'oversized geometry is point-only');
+
+const reviewQueue={pendingPublications:['local','other','uncertain','regional'].map((id,i)=>({
+    id,category:i===3?'mchs':'water',publishedAt:f.generatedAt,reviewMunicipalityId:['a','b',null,'b'][i]
+}))};
+assert.deepEqual(P.attention(reviewQueue,'all',now,'a').map(p=>p.id),['local','uncertain','regional']);
+assert.equal(P.attention(reviewQueue,'all',now).length,4);
+assert.equal(P.attention(reviewQueue,'water',now,'a').length,2);

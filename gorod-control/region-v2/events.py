@@ -5,10 +5,60 @@ hash. Unsupported posts remain pending. This is NOT a general Russian NLP parser
 """
 import json
 import re
-from collections import Counter
+from collections import Counter, defaultdict
 from datetime import timedelta
 from core import CATEGORIES, utc, covers
 from health import snapshot
+
+
+REVIEW_NOTES = {
+    'RESTORATION_ADDRESS_MISMATCH':
+        'В сообщении о восстановлении другой список улиц. Требуется сверка с исходной аварией.',
+    'AMBIGUOUS_OR_UNMATCHED_RESTORATION':
+        'Сообщение о восстановлении пока не удалось однозначно связать с аварией.',
+    'MCHS_SCOPE_OR_OFFICIAL_EXPIRY_REVIEW':
+        'Публикация МЧС. Территория или срок предупреждения требуют проверки.',
+    'UNRESOLVED_GAR_STREETS': 'Не удалось однозначно определить улицы по адресному справочнику.',
+}
+
+
+def expires_at(event):
+    if event['category'] == 'mchs':
+        return utc(event['end'])
+    anchor = event.get('end') or event.get('start') or event['publishedAt']
+    return utc(anchor) + timedelta(hours=36)
+
+
+def review_city(post, category, cities_by_name):
+    """Scope only explicit single-city templates, never infer an outage."""
+    if post.get('forwarded') or category not in {'water', 'power'}:
+        return None
+    text = post.get('text', '').strip()
+    if category == 'water':
+        if text.count('Адреса:') != 1:
+            return None
+        block = re.split(r'ℹ|🔗|⏱|Ориентировочное время', text.split('Адреса:')[1])[0]
+        rows = [line.strip() for line in block.splitlines() if line.strip()]
+        if not rows or not all(re.fullmatch(r'г\.?\s+([А-ЯЁа-яё -]+),\s*[^,]+', line) for line in rows):
+            return None
+        names = {re.split(r'г\.?\s+', line, maxsplit=1)[1].split(',')[0].strip().casefold()
+                 for line in rows}
+        if len(names) != 1:
+            return None
+        name = names.pop()
+    else:
+        hit = re.match(r'^г\.?\s+([А-ЯЁа-яё -]+),[^\n]*?произошло технологическое нарушение', text)
+        if not hit:
+            return None
+        name = hit[1].strip().casefold()
+    # A second city, settlement or district-wide notice stays in the common queue.
+    rest = re.sub(r'\b\d{1,2}\.\d{1,2}\.\d{4}\s*г\.', '', text, flags=re.I)
+    rest = re.sub(r'(?<!\w)г\.?\s+' + re.escape(name) + r'(?=\s*,)', '', rest, flags=re.I)
+    if re.search(r'(?<!\w)(?:г\.?\s+(?=[а-я])|город\w*\s|пос[. ]|п\.|ст\.|х\.|с\.\s|'
+                 r'станиц\w*\s|хутор\w*\s|сел[оа]\s|пос[её]лок\s|област\w*\b)', rest, re.I):
+        return None
+    ids = cities_by_name.get(name, [])
+    return ids[0] if len(ids) == 1 else None
 
 
 class Ledger:
@@ -66,7 +116,7 @@ class Ledger:
                                   (event['eventId'],)).fetchone()
         return json.loads(row[0]) if row else event
 
-    def enrich_addresses(self, record, now):
+    def enrich_addresses(self, record, now, *, explicit_additions=()):
         """Append audited, address-only enrichment. Original evidence stays immutable."""
         updated=self._validate(record,now)
         row=self.store.db.execute('SELECT payload FROM reviewed_events WHERE id=?',(updated['eventId'],)).fetchone()
@@ -76,7 +126,18 @@ class Ledger:
         if {k:v for k,v in previous.items() if k not in mutable}!={k:v for k,v in updated.items() if k not in mutable}:
             raise ValueError('Address amendment cannot alter evidence, locality or timing')
         if not set(previous['addressIds'])<=set(updated['addressIds']):raise ValueError('Cannot remove accepted addresses')
-        if len(updated.get('unresolvedAddresses',[]))>=len(previous.get('unresolvedAddresses',[])):return False
+        if len(updated.get('unresolvedAddresses',[]))>=len(previous.get('unresolvedAddresses',[])):
+            # Older parsers silently missed some explicitly typed avenues.
+            # Do not change closed events, house precision, or existing evidence.
+            added=set(updated['addressIds'])-set(previous['addressIds'])
+            if (not added or not added <= set(explicit_additions)
+                    or previous.get('unresolvedAddresses') or updated.get('unresolvedAddresses')
+                    or previous.get('addressMatchPrecision') != 'street'
+                    or updated.get('addressMatchPrecision') != 'street'
+                    or previous.get('category') != 'water' or expires_at(previous) <= utc(now)
+                    or self.store.db.execute("SELECT 1 FROM review_log WHERE json_extract(payload,'$.targetEventId')=?",
+                                            (previous['eventId'],)).fetchone()):
+                return False
         # Some previously unresolved source text must now map to an exact GAR street.
         if not set(updated.get('unresolvedAddresses',[]))<=set(previous.get('unresolvedAddresses',[])):
             raise ValueError('Cannot introduce different unresolved evidence')
@@ -164,8 +225,7 @@ class Ledger:
             if current and current[0]==r['sourceHash']:closures.append(r)
         for row in self.store.db.execute('SELECT payload FROM reviewed_events'):
             e = self.projected(json.loads(row[0]))
-            anchor = e.get('end') or e.get('start') or e['publishedAt']
-            expires = utc(e['end']) if e['category'] == 'mchs' else utc(anchor) + timedelta(hours=36)
+            expires = expires_at(e)
             if utc(now) >= expires:
                 continue
             if any(r['type'] == 'cancellation' and r['targetEventId'] == e['eventId']
@@ -197,34 +257,66 @@ class Ledger:
         informational={(r[0],r[1],r[2]) for r in self.store.db.execute(
             "SELECT channel,id,hash FROM post_dispositions WHERE kind='information'")}
         result = []
+        cities_by_name = defaultdict(list)
+        for city in self.cities.values():
+            cities_by_name[city['name'].casefold()].append(city['id'])
+        handled = reviewed | informational
+        reasons = {(c,i,h): reason for c,i,h,reason in self.store.db.execute(
+            "SELECT channel,id,hash,reason FROM post_dispositions WHERE kind='pending'")}
         for source in self.store.channels.values():
             for row in self.store.db.execute('SELECT id,hash,payload FROM posts WHERE channel=?', (source['id'],)):
-                if (source['id'], row[0], row[1]) in reviewed|informational:
+                if (source['id'], row[0], row[1]) in handled:
                     continue
                 post = json.loads(row[2])
                 text = post.get('text', '')
                 if not text.strip() and post.get('forwarded'):
                     text = next((item.get('text', '') for item in post.get('linkedContent', [])
                                  if item.get('kind') == 'FORWARD' and item.get('text', '').strip()), '')
+                category = next(iter(source['categories']))
+                city_id = review_city(post, category, cities_by_name) if len(source['categories']) == 1 else None
+                reason = reasons.get((source['id'], row[0], row[1]))
+                if category == 'mchs' and re.match(r'^#ЧтоВчераПроизошло\?.{0,12}\s+За\s+\d{1,2}\s+[а-яё]+\s+\d{4}\s+года\b', text, re.I):
+                    note = 'Сводка МЧС за прошедшие сутки. Сообщение сохранено для проверки.'
+                else:
+                    note = REVIEW_NOTES.get(reason, 'Публикация ожидает разбора. Адрес и влияние пока не подтверждены.')
                 result.append({'id': source['id'] + '/' + row[0], 'sourceId': source['id'],
-                               'category':next(iter(source['categories'])),
+                               'reviewMunicipalityId': city_id,
+                               'category':category,
                                'partiallyAccepted':bool(self.store.db.execute("SELECT 1 FROM reviewed_events WHERE json_extract(payload,'$.sourceId')=? AND json_extract(payload,'$.messageId')=? AND json_extract(payload,'$.sourceHash')=?",(source['id'],row[0],row[1])).fetchone()),
                                'publishedAt': post['publishedAt'], 'url': source['url'],
                                'text': text[:2000], 'forwarded': post.get('forwarded', False),
                                'attachmentCount': post.get('attachmentCount', 0),
-                               'message': 'Публикация ожидает разбора; адрес и влияние не подтверждены'})
+                               'message': note})
         return result
 
     def feed(self, now):
         pending = self.pending()
-        pending_by_source=Counter(p['sourceId'] for p in pending)
+        common = Counter()
+        local = Counter()
+        for post in pending:
+            target = post['reviewMunicipalityId']
+            if target:
+                local[post['sourceId'],target] += 1
+            else:
+                common[post['sourceId']] += 1
         cities = []
         for city in self.cities.values():
-            counts = {category: sum(pending_by_source[s['id']]
+            counts = {category: sum(common[s['id']] + local[s['id'], city['id']]
                 for s in self.store.channels.values() if s.get('enabled') and s.get('identity_verified')
                 and covers(s,category,city['id']) and category in s.get('categories', []))
                 for category in CATEGORIES}
             health = snapshot(self.store, city['id'], now, pending_counts=counts)
+            for category, row in health['categoryHealth'].items():
+                if not row['pendingReview']:
+                    continue
+                scoped = sum(local[source, city['id']] for source in row['sourceIds'])
+                row['pendingInMunicipality'] = scoped
+                row['pendingRegionalOrUnknown'] = counts[category] - scoped
+                if category == 'mchs':
+                    row['message'] += '. Это областные публикации, включая новости и сводки'
+                else:
+                    row['message'] += (f'. С указанием города — {scoped}, по области или без точной '
+                                       f'привязки — {counts[category] - scoped}')
             cities.append({'id': city['id'], 'name': city.get('label',city['name']), 'health': health['categoryHealth']})
         return {'schemaVersion': 1, 'mode': 'max-only', 'regionId': 'RU-ROS',
                 'dataMode': self.catalog.get('dataMode', 'production'),
