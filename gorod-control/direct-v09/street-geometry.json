@@ -11131,10 +11131,10 @@
       "note": "Улица из объявления. Не координаты аварии."
     },
     "ул:объединенная": {
-      "timestamp": 1798126772.25045,
+      "timestamp": 1798386257.436271,
       "segments": [],
       "provider": "OpenStreetMap",
-      "api": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+      "api": "https://overpass-api.de/api/interpreter",
       "note": "Улица из объявления. Не координаты аварии."
     },
     "ул:володарского": {
@@ -36176,10 +36176,10 @@
       "note": "Улица из объявления. Не координаты аварии."
     },
     "ул:фучика": {
-      "timestamp": 1798126772.25045,
+      "timestamp": 1798386257.436271,
       "segments": [],
       "provider": "OpenStreetMap",
-      "api": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+      "api": "https://overpass-api.de/api/interpreter",
       "note": "Улица из объявления. Не координаты аварии."
     },
     "ул:новогодняя": {
@@ -38629,6 +38629,41 @@
       "segments": [],
       "provider": "OpenStreetMap",
       "api": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+      "note": "Улица из объявления. Не координаты аварии."
+    },
+    "пер:· автомобильный": {
+      "timestamp": 1798386257.436271,
+      "segments": [],
+      "provider": "OpenStreetMap",
+      "api": "https://overpass-api.de/api/interpreter",
+      "note": "Улица из объявления. Не координаты аварии."
+    },
+    "пер:· межевой": {
+      "timestamp": 1798386257.436271,
+      "segments": [],
+      "provider": "OpenStreetMap",
+      "api": "https://overpass-api.de/api/interpreter",
+      "note": "Улица из объявления. Не координаты аварии."
+    },
+    "пер:· новый": {
+      "timestamp": 1798386257.436271,
+      "segments": [],
+      "provider": "OpenStreetMap",
+      "api": "https://overpass-api.de/api/interpreter",
+      "note": "Улица из объявления. Не координаты аварии."
+    },
+    "пер:· нижний": {
+      "timestamp": 1798386257.436271,
+      "segments": [],
+      "provider": "OpenStreetMap",
+      "api": "https://overpass-api.de/api/interpreter",
+      "note": "Улица из объявления. Не координаты аварии."
+    },
+    "пер:· алма-атинский": {
+      "timestamp": 1798386257.436271,
+      "segments": [],
+      "provider": "OpenStreetMap",
+      "api": "https://overpass-api.de/api/interpreter",
       "note": "Улица из объявления. Не координаты аварии."
     }
   }
