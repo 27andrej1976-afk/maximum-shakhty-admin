@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "version": "0.9.0-test",
-  "checkedAt": "2026-12-30T17:36:33.699887+00:00",
+  "checkedAt": "2026-12-30T23:00:27.815293+00:00",
   "coverage": "partial",
   "sources": [
     {
@@ -12,25 +12,28 @@
       "lastPostAt": "2026-12-29T18:07:33+00:00",
       "url": "https://t.me/s/admshakhty",
       "note": "Публичные публикации администрации Шахт",
-      "checkedAt": "2026-12-30T17:34:23.351635+00:00"
+      "checkedAt": "2026-12-30T22:58:56.711477+00:00"
     },
     {
       "id": "water_kvu",
       "url": "https://kvu.su/utilities/rss.xml",
-      "checkedAt": "2026-12-30T17:34:23.351635+00:00",
+      "checkedAt": "2026-12-30T22:58:56.711477+00:00",
       "coverage": "partial",
-      "status": "error",
-      "posts": 0,
-      "note": "Не удалось прочитать RSS КВУ: <urlopen error timed out>"
+      "status": "ok",
+      "readStatus": "ok",
+      "posts": 10,
+      "matchingPosts": 2,
+      "lastPostAt": "2026-12-27T11:03:09+03:00",
+      "note": "Публикации СМИ об отключениях воды; не прямая лента водоканала"
     },
     {
       "id": "repost_rostov",
       "status": "ok",
       "readStatus": "ok",
       "coverage": "partial",
-      "posts": 200,
+      "posts": 48,
       "matchingPosts": 0,
-      "checkedAt": "2026-12-30T17:34:23.351635+00:00",
+      "checkedAt": "2026-12-30T22:58:56.711477+00:00",
       "lastPostAt": null,
       "url": "https://newsrostov.ru/rss.xml",
       "note": "Перепечатки УРСВ с документом и сообщения с авторством администрации Шахт"
@@ -42,7 +45,7 @@
       "coverage": "partial",
       "posts": 200,
       "matchingPosts": 0,
-      "checkedAt": "2026-12-30T17:34:23.351635+00:00",
+      "checkedAt": "2026-12-30T22:58:56.711477+00:00",
       "lastPostAt": null,
       "url": "https://news-don.ru/rss.xml",
       "note": "Перепечатки УРСВ с документом и сообщения с авторством администрации Шахт"
@@ -53,11 +56,11 @@
       "url": "https://newsrostov.ru/rss.xml",
       "readStatus": "ok",
       "coverage": "partial",
-      "posts": 200,
+      "posts": 48,
       "matchingPosts": 0,
       "lastPostAt": null,
       "note": "Перепечатки сообщений Донэнерго через MAX / администрацию; не полная лента отключений",
-      "checkedAt": "2026-12-30T17:35:09.037010+00:00"
+      "checkedAt": "2026-12-30T22:59:04.049887+00:00"
     },
     {
       "id": "power_repost_don",
@@ -69,7 +72,7 @@
       "matchingPosts": 0,
       "lastPostAt": null,
       "note": "Перепечатки сообщений Донэнерго через MAX / администрацию; не полная лента отключений",
-      "checkedAt": "2026-12-30T17:35:09.037010+00:00"
+      "checkedAt": "2026-12-30T22:59:04.049887+00:00"
     },
     {
       "id": "power_city",
@@ -81,7 +84,7 @@
       "matchingPosts": 0,
       "lastPostAt": null,
       "note": "Официальный канал администрации Шахт; отбираются только адресные сообщения о свете",
-      "checkedAt": "2026-12-30T17:35:09.037010+00:00"
+      "checkedAt": "2026-12-30T22:59:04.049887+00:00"
     },
     {
       "id": "gas_city",
@@ -93,7 +96,7 @@
       "matchingPosts": 0,
       "lastPostAt": null,
       "note": "Официальный канал администрации Шахт; отбираются только адресные сообщения о газе",
-      "checkedAt": "2026-12-30T17:35:09.037010+00:00"
+      "checkedAt": "2026-12-30T22:59:04.049887+00:00"
     },
     {
       "id": "gas",
@@ -103,7 +106,7 @@
       "posts": 0,
       "lastPostAt": null,
       "note": "Официальный сайт доступен, но адресная лента отключений газа не подтверждена; автоматических тревог по газу пока нет",
-      "checkedAt": "2026-12-30T17:35:09.037010+00:00"
+      "checkedAt": "2026-12-30T22:59:04.049887+00:00"
     },
     {
       "id": "mchs",
@@ -112,7 +115,7 @@
       "coverage": "partial",
       "transport": "regional_max",
       "url": "https://max.ru/id6164228703_gos",
-      "checkedAt": "2026-12-30T17:31:47.384000+00:00",
+      "checkedAt": "2026-12-30T22:58:43.614000+00:00",
       "matchingPosts": 0,
       "note": "Основная RSS-лента МЧС недоступна или устарела. Резерв — официальный канал МЧС в MAX через «Дон под контролем». Показаны проверенные предупреждения для Шахт и всей области. Охват частичный."
     },
@@ -121,20 +124,20 @@
       "status": "ok",
       "transport": "direct_https",
       "url": "https://donenergo.ru/grafik-otklyucheniy/61/1/",
-      "checkedAt": "2026-12-30T17:36:33.699887+00:00",
+      "checkedAt": "2026-12-30T23:00:27.815293+00:00",
       "lastPostAt": null,
       "posts": 1,
       "matchingPosts": 0,
       "note": "Прямой официальный график ШМЭС. Отсутствие плановых работ не исключает аварии.",
       "noPlannedWorkNotices": [],
       "tlsVerified": true,
-      "contentSha256": "2e8980f961dc3634b30a4355b967093d6778d14e8ec536e98c93622704d80420",
-      "durationSeconds": 1.35
+      "contentSha256": "4fb5e67958ab4e51403a3de5e35cf207b471614d5e9d641e5f2ec413494b1803",
+      "durationSeconds": 1.64
     },
     {
       "id": "max_city",
       "url": "https://max.ru/shakhtygorod",
-      "checkedAt": "2026-12-30T17:36:33.699887+00:00",
+      "checkedAt": "2026-12-30T23:00:27.815293+00:00",
       "status": "ok",
       "readStatus": "ok",
       "coverage": "partial",
@@ -147,7 +150,7 @@
     {
       "id": "max_water",
       "url": "https://max.ru/id6167110467_gos",
-      "checkedAt": "2026-12-30T17:36:33.699887+00:00",
+      "checkedAt": "2026-12-30T23:00:27.815293+00:00",
       "status": "ok",
       "readStatus": "ok",
       "coverage": "partial",
@@ -160,7 +163,7 @@
     {
       "id": "max_power",
       "url": "https://max.ru/id6163089292_biz",
-      "checkedAt": "2026-12-30T17:36:33.699887+00:00",
+      "checkedAt": "2026-12-30T23:00:27.815293+00:00",
       "status": "ok",
       "readStatus": "ok",
       "coverage": "partial",
