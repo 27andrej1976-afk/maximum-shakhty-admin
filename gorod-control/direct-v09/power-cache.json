@@ -207,63 +207,6 @@
       "retained": true
     },
     {
-      "id": "water-max_water-117867407884690188",
-      "publishedAt": "2026-12-29T03:11:54.256000+00:00",
-      "kind": "emergency",
-      "start": "2026-12-29T06:10:00+03:00",
-      "end": null,
-      "startBasis": "explicit",
-      "endBasis": "unknown",
-      "resolvedAt": "2026-12-29T19:40:00+03:00",
-      "workSite": "пер булавина|34",
-      "url": "https://max.ru/id6167110467_gos",
-      "officialUrl": "https://max.ru/id6167110467_gos",
-      "source": "ГУП РО «УРСВ»",
-      "origin": "official_max",
-      "text": "Филиал \"Шахтинский\" сообщает:\n\n⚠️ Отключение воды\n\n🔧 Причина\nВ связи аварийной ситуацией на трубопроводе по адресу : пер. Булавина, д.34  с 06-10 час. 29.12.2026 г.\n\n🗺️ Адреса:\nг Шахты, пер Булавина, д 32\nг Шахты, пер Булавина, д 34\nг Шахты, пер Булавина, д 36\nг Шахты, ул Смидовича, д 145\n\nℹ️ Подробности\nОриентировочное время восстановления водоснабжения  14-00 час. 29.12.2026г. Подвоз воды будет осуществляться по заявкам абонентов. Телефон диспетчерской службы ГУП РО «УРСВ»: 88632855777 (многоканальный).\n\n🔗 Подробнее: https://rovodokanal.ru/emergency-alerts/2262",
-      "textSha256": "dd9b270bffb057d87907afdc9657eb344a2ca07d6513eedaf748d2a5e3aaa9c5",
-      "affected": [
-        {
-          "street": "пер Булавина",
-          "houses": [
-            "32",
-            "34",
-            "36"
-          ]
-        },
-        {
-          "street": "ул Смидовича",
-          "houses": [
-            "145"
-          ]
-        }
-      ],
-      "zones": [],
-      "unmappedAreaText": [],
-      "sourceId": "max_water",
-      "reviewRequired": false,
-      "requiresReview": false,
-      "noticeId": "max_water/117867407884690188",
-      "category": "water",
-      "status": "resolved",
-      "revision": 1,
-      "evidence": [
-        "https://max.ru/id6167110467_gos",
-        "https://max.ru/id6167110467_gos"
-      ],
-      "updates": [
-        "max_water/117867407884690188",
-        "max_water/117870603220179896"
-      ],
-      "point": null,
-      "precision": "street",
-      "description": "Филиал \"Шахтинский\" сообщает: ⚠ Отключение воды 🔧 Причина В связи аварийной ситуацией на трубопроводе по адресу : пер. Булавина, д.34 с 06-10 час. 29.12.2026 г. 🗺 Адреса: г Шахты, пер Булавина, д 32 г Шахты, пер Булавина, д 34 г Шахты, пер Булавина, д 36 г Шахты, ул Смидовича, д 145 ℹ Подробности Ориентировочное время восстановления водоснабжения 14-00 час. 29.12.2026г. Подвоз воды будет осуществляться по заявкам абонентов. Телефон дисп",
-      "title": "Ограничение водоснабжения",
-      "lastConfirmedAt": "2026-12-30T09:58:49.373973+00:00",
-      "retainUntil": "2026-12-30T18:10:00+03:00",
-      "retained": false
-    },
-    {
       "id": "restore-water-max_water/117869830229090044",
       "publishedAt": "2026-12-29T13:27:56.298000+00:00",
       "kind": "resolved",
@@ -316,7 +259,7 @@
       "requiresReview": false,
       "category": "water",
       "status": "resolved",
-      "lastConfirmedAt": "2026-12-30T09:58:49.373973+00:00",
+      "lastConfirmedAt": "2026-12-30T17:36:33.699887+00:00",
       "retainUntil": "2026-12-31T01:27:56.298000+00:00",
       "retained": false
     },
@@ -359,7 +302,7 @@
       "requiresReview": false,
       "category": "water",
       "status": "resolved",
-      "lastConfirmedAt": "2026-12-30T09:58:49.373973+00:00",
+      "lastConfirmedAt": "2026-12-30T17:36:33.699887+00:00",
       "retainUntil": "2026-12-31T04:44:31.206000+00:00",
       "retained": false
     },
@@ -396,8 +339,138 @@
       "requiresReview": false,
       "category": "water",
       "status": "resolved",
-      "lastConfirmedAt": "2026-12-30T09:58:49.373973+00:00",
+      "lastConfirmedAt": "2026-12-30T17:36:33.699887+00:00",
       "retainUntil": "2026-12-31T04:54:01.190000+00:00",
+      "retained": false
+    },
+    {
+      "id": "restore-water-max_water/117874808998932846",
+      "publishedAt": "2026-12-30T10:34:06.297000+00:00",
+      "kind": "resolved",
+      "start": null,
+      "end": null,
+      "startBasis": "unknown",
+      "endBasis": "unknown",
+      "resolvedAt": "2026-12-30T13:30:00+03:00",
+      "workSite": "ул василевской|23а",
+      "url": "https://max.ru/id6167110467_gos",
+      "officialUrl": "https://max.ru/id6167110467_gos",
+      "source": "ГУП РО «УРСВ»",
+      "origin": "official_max",
+      "text": "Филиал \"Шахтинский\" сообщает:\n\n⚠️ Работы завершены\n\n🔧 Причина\nВ 13-30 час. 30.12.2026 г.  работы по адресу: ул. Василевской , д. 23А  завершены. Водоснабжение восстановлено.\n\n🗺️ Адреса:\nг Шахты, ул Северная\nг Шахты, Енисейский пер\nг Шахты, ул Даниловская\nг Шахты, ул Краснознаменная\nг Шахты, ул Василевской\nг Шахты, ул Федосеева\nг Шахты, ул Войкова\nг Шахты, Дарьяльский пер\n\n🔗 Подробнее: https://rovodokanal.ru/emergency-alerts/2280",
+      "textSha256": "d36eedcbdc25555154dbe47b043a70812f3b24c80b97d34eedd1c2a0bc2014b3",
+      "affected": [
+        {
+          "street": "ул Северная",
+          "houses": []
+        },
+        {
+          "street": "пер Енисейский",
+          "houses": []
+        },
+        {
+          "street": "ул Даниловская",
+          "houses": []
+        },
+        {
+          "street": "ул Краснознаменная",
+          "houses": []
+        },
+        {
+          "street": "ул Василевской",
+          "houses": []
+        },
+        {
+          "street": "ул Федосеева",
+          "houses": []
+        },
+        {
+          "street": "ул Войкова",
+          "houses": []
+        },
+        {
+          "street": "пер Дарьяльский",
+          "houses": []
+        }
+      ],
+      "zones": [],
+      "unmappedAreaText": [],
+      "sourceId": "max_water",
+      "reviewRequired": false,
+      "requiresReview": false,
+      "category": "water",
+      "status": "resolved",
+      "lastConfirmedAt": "2026-12-30T17:36:33.699887+00:00",
+      "retainUntil": "2026-12-31T22:34:06.297000+00:00",
+      "retained": false
+    },
+    {
+      "id": "restore-water-max_water/117875831385315110",
+      "publishedAt": "2026-12-30T14:54:06.675000+00:00",
+      "kind": "resolved",
+      "start": null,
+      "end": null,
+      "startBasis": "unknown",
+      "endBasis": "unknown",
+      "resolvedAt": "2026-12-30T17:45:00+03:00",
+      "workSite": "ул горбачева|5",
+      "url": "https://max.ru/id6167110467_gos",
+      "officialUrl": "https://max.ru/id6167110467_gos",
+      "source": "ГУП РО «УРСВ»",
+      "origin": "official_max",
+      "text": "Филиал \"Шахтинский\" сообщает:\n\n⚠️ Работы завершены\n\n🔧 Причина\nВ 17-45  час. 30.12.2026 г. аварийно-восстановительные работы на трубопроводе по адресу: ул.Горбачева, д. 5  завершены.   Водоснабжение восстановлено.\n\n🗺️ Адреса:\nг Шахты, пер Горбачева\nг Шахты, ул Столичная\nг Шахты, Терешковой пер\nг Шахты, ул Неглинская\nг Шахты, ул Ильюшина\nг Шахты, пр-кт Ленинского Комсомола\nг Шахты, Алмазный пер\nг Шахты, Сокольнический пер\nг Шахты, Пламенный пер\nг Шахты, Ковровый пер\n\n🔗 Подробнее: https://rovodokanal.ru/emergency-alerts/2286",
+      "textSha256": "bcc8b0dce57bf62f7b56e0628c58d6612be8ed04f65eb99ca8efb516d06b16fc",
+      "affected": [
+        {
+          "street": "пер Горбачева",
+          "houses": []
+        },
+        {
+          "street": "ул Столичная",
+          "houses": []
+        },
+        {
+          "street": "пер Терешковой",
+          "houses": []
+        },
+        {
+          "street": "ул Неглинская",
+          "houses": []
+        },
+        {
+          "street": "ул Ильюшина",
+          "houses": []
+        },
+        {
+          "street": "проспект Ленинского Комсомола",
+          "houses": []
+        },
+        {
+          "street": "пер Алмазный",
+          "houses": []
+        },
+        {
+          "street": "пер Сокольнический",
+          "houses": []
+        },
+        {
+          "street": "пер Пламенный",
+          "houses": []
+        },
+        {
+          "street": "пер Ковровый",
+          "houses": []
+        }
+      ],
+      "zones": [],
+      "unmappedAreaText": [],
+      "sourceId": "max_water",
+      "reviewRequired": false,
+      "requiresReview": false,
+      "category": "water",
+      "status": "resolved",
+      "lastConfirmedAt": "2026-12-30T17:36:33.699887+00:00",
+      "retainUntil": "2027-01-01T02:54:06.675000+00:00",
       "retained": false
     }
   ]
