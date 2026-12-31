@@ -1,83 +1,62 @@
 {
   "events": [
     {
-      "id": "restore-water-max_water/117870603220179896",
-      "publishedAt": "2026-12-29T16:44:31.206000+00:00",
-      "kind": "resolved",
-      "start": null,
-      "end": null,
-      "startBasis": "unknown",
-      "endBasis": "unknown",
-      "resolvedAt": "2026-12-29T19:40:00+03:00",
-      "workSite": "пер булавина|34",
-      "url": "https://max.ru/id6167110467_gos",
-      "officialUrl": "https://max.ru/id6167110467_gos",
-      "source": "ГУП РО «УРСВ»",
+      "id": "max_power/117880586170692669-power",
+      "category": "power",
+      "kind": "emergency",
+      "status": "active",
+      "sourceId": "max_power",
+      "source": "АО Донэнерго · отключения",
       "origin": "official_max",
-      "text": "Филиал \"Шахтинский\" сообщает:\n\n⚠️ Работы завершены\n\n🔧 Причина\nВ 19-40 час. 29.12.2026 г.  работы  по адресу: пер. Булавина, д. 34  завершены. Ориентировочное время стабилизации давления холодного водоснабжения 23-30 час. 29.12.2026 г.\n\n🗺️ Адреса:\nг Шахты, пер Булавина, д 32\nг Шахты, пер Булавина, д 34\nг Шахты, пер Булавина, д 36\nг Шахты, ул Смидовича, д 145\n\n🔗 Подробнее: https://rovodokanal.ru/emergency-alerts/2273",
-      "textSha256": "2aa435abce0454969c124ce00f596702ec985b523802d14198b7f08e976de9c4",
+      "url": "https://max.ru/id6163089292_biz",
+      "officialUrl": "https://max.ru/id6163089292_biz",
+      "publishedAt": "2026-12-31T11:03:18.942000+00:00",
+      "start": "2026-12-31T13:50:00+03:00",
+      "end": "2026-12-31T16:50:00+03:00",
+      "endBasis": "estimated",
+      "title": "Аварийное отключение электричества",
+      "description": "г. Шахты, в 13:50 произошло технологическое нарушение в сети 10 кВ, что привело к частичному отключению потребителей в границах: ул. Советская, ул. Ленина, ул. Халтурина, ул. Каляева, ул. Пролетарская, ул. Скрылева, ул. Рабоче-Крестьянская, ул. Земледельческая. Ориентировочное время восстановления электроснабжения в течение 3 часов. ***Напоминаем, что электроснабжение будет возобновлено без предупреждения!",
+      "fullText": "г. Шахты, в 13:50 произошло технологическое нарушение в сети 10 кВ, что привело к частичному отключению потребителей в границах: ул. Советская, ул. Ленина, ул. Халтурина, ул. Каляева, ул. Пролетарская, ул. Скрылева, ул. Рабоче-Крестьянская, ул. Земледельческая.\n\nОриентировочное время восстановления электроснабжения в течение 3 часов.\n\n***Напоминаем, что электроснабжение будет возобновлено без предупреждения!",
       "affected": [
         {
-          "street": "пер Булавина",
-          "houses": [
-            "32",
-            "34",
-            "36"
-          ]
+          "street": "ул. Советская",
+          "houses": []
         },
         {
-          "street": "ул Смидовича",
-          "houses": [
-            "145"
-          ]
-        }
-      ],
-      "zones": [],
-      "unmappedAreaText": [],
-      "sourceId": "max_water",
-      "reviewRequired": false,
-      "requiresReview": false,
-      "category": "water",
-      "status": "resolved",
-      "lastConfirmedAt": "2026-12-31T03:36:36.324772+00:00",
-      "retainUntil": "2026-12-31T04:44:31.206000+00:00",
-      "retained": false
-    },
-    {
-      "id": "restore-water-max_water/117870640574642184",
-      "publishedAt": "2026-12-29T16:54:01.190000+00:00",
-      "kind": "resolved",
-      "start": null,
-      "end": null,
-      "startBasis": "unknown",
-      "endBasis": "unknown",
-      "resolvedAt": "2026-12-29T19:50:00+03:00",
-      "workSite": "ул горбунова|12а",
-      "url": "https://max.ru/id6167110467_gos",
-      "officialUrl": "https://max.ru/id6167110467_gos",
-      "source": "ГУП РО «УРСВ»",
-      "origin": "official_max",
-      "text": "Филиал \"Шахтинский\" сообщает:\n\n⚠️ Работы завершены\n\n🔧 Причина\nВ 19-50 час. 29.12.2026 г.  работы по адресу: ул. Горбунова , д. 12А  завершены. Водоснабжение восстановлено.\n\n🗺️ Адреса:\nг Шахты, ул Горбунова, д 12\nг Шахты, ул Горбунова, д 12а\nг Шахты, ул Горбунова, д 14\n\n🔗 Подробнее: https://rovodokanal.ru/emergency-alerts/2274",
-      "textSha256": "3d2caccce44c8a023ab1a1880247ffdc105e78d55ff0b79a3019749140dd69a2",
-      "affected": [
+          "street": "ул. Ленина",
+          "houses": []
+        },
         {
-          "street": "ул Горбунова",
-          "houses": [
-            "12",
-            "12а",
-            "14"
-          ]
+          "street": "ул. Халтурина",
+          "houses": []
+        },
+        {
+          "street": "ул. Каляева",
+          "houses": []
+        },
+        {
+          "street": "ул. Пролетарская",
+          "houses": []
+        },
+        {
+          "street": "ул. Скрылева",
+          "houses": []
+        },
+        {
+          "street": "ул. Рабоче-Крестьянская",
+          "houses": []
+        },
+        {
+          "street": "ул. Земледельческая",
+          "houses": []
         }
       ],
-      "zones": [],
       "unmappedAreaText": [],
-      "sourceId": "max_water",
-      "reviewRequired": false,
       "requiresReview": false,
-      "category": "water",
-      "status": "resolved",
-      "lastConfirmedAt": "2026-12-31T03:36:36.324772+00:00",
-      "retainUntil": "2026-12-31T04:54:01.190000+00:00",
+      "point": null,
+      "precision": "street",
+      "lastConfirmedAt": "2026-12-31T11:44:16.820188+00:00",
+      "retainUntil": "2027-01-02T04:50:00+03:00",
       "retained": false
     },
     {
@@ -137,7 +116,7 @@
       "requiresReview": false,
       "category": "water",
       "status": "resolved",
-      "lastConfirmedAt": "2026-12-31T03:36:36.324772+00:00",
+      "lastConfirmedAt": "2026-12-31T11:44:16.820188+00:00",
       "retainUntil": "2026-12-31T22:34:06.297000+00:00",
       "retained": false
     },
@@ -206,7 +185,7 @@
       "requiresReview": false,
       "category": "water",
       "status": "resolved",
-      "lastConfirmedAt": "2026-12-31T03:36:36.324772+00:00",
+      "lastConfirmedAt": "2026-12-31T11:44:16.820188+00:00",
       "retainUntil": "2027-01-01T02:54:06.675000+00:00",
       "retained": false
     }
