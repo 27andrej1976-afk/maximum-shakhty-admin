@@ -4,7 +4,7 @@
       "id": "max_power/117880586170692669-power",
       "category": "power",
       "kind": "emergency",
-      "status": "active",
+      "status": "unconfirmed",
       "sourceId": "max_power",
       "source": "АО Донэнерго · отключения",
       "origin": "official_max",
@@ -55,7 +55,7 @@
       "requiresReview": false,
       "point": null,
       "precision": "street",
-      "lastConfirmedAt": "2026-12-31T11:44:16.820188+00:00",
+      "lastConfirmedAt": "2026-12-31T19:05:52.976807+00:00",
       "retainUntil": "2027-01-02T04:50:00+03:00",
       "retained": false
     },
@@ -116,7 +116,7 @@
       "requiresReview": false,
       "category": "water",
       "status": "resolved",
-      "lastConfirmedAt": "2026-12-31T11:44:16.820188+00:00",
+      "lastConfirmedAt": "2026-12-31T19:05:52.976807+00:00",
       "retainUntil": "2026-12-31T22:34:06.297000+00:00",
       "retained": false
     },
@@ -185,7 +185,7 @@
       "requiresReview": false,
       "category": "water",
       "status": "resolved",
-      "lastConfirmedAt": "2026-12-31T11:44:16.820188+00:00",
+      "lastConfirmedAt": "2026-12-31T19:05:52.976807+00:00",
       "retainUntil": "2027-01-01T02:54:06.675000+00:00",
       "retained": false
     }
