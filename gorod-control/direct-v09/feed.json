@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "version": "0.9.0-test",
-  "checkedAt": "2026-12-30T23:00:27.815293+00:00",
+  "checkedAt": "2026-12-31T03:36:36.324772+00:00",
   "coverage": "partial",
   "sources": [
     {
@@ -12,12 +12,12 @@
       "lastPostAt": "2026-12-29T18:07:33+00:00",
       "url": "https://t.me/s/admshakhty",
       "note": "Публичные публикации администрации Шахт",
-      "checkedAt": "2026-12-30T22:58:56.711477+00:00"
+      "checkedAt": "2026-12-31T03:35:07.413542+00:00"
     },
     {
       "id": "water_kvu",
       "url": "https://kvu.su/utilities/rss.xml",
-      "checkedAt": "2026-12-30T22:58:56.711477+00:00",
+      "checkedAt": "2026-12-31T03:35:07.413542+00:00",
       "coverage": "partial",
       "status": "ok",
       "readStatus": "ok",
@@ -31,9 +31,9 @@
       "status": "ok",
       "readStatus": "ok",
       "coverage": "partial",
-      "posts": 48,
+      "posts": 49,
       "matchingPosts": 0,
-      "checkedAt": "2026-12-30T22:58:56.711477+00:00",
+      "checkedAt": "2026-12-31T03:35:07.413542+00:00",
       "lastPostAt": null,
       "url": "https://newsrostov.ru/rss.xml",
       "note": "Перепечатки УРСВ с документом и сообщения с авторством администрации Шахт"
@@ -45,7 +45,7 @@
       "coverage": "partial",
       "posts": 200,
       "matchingPosts": 0,
-      "checkedAt": "2026-12-30T22:58:56.711477+00:00",
+      "checkedAt": "2026-12-31T03:35:07.413542+00:00",
       "lastPostAt": null,
       "url": "https://news-don.ru/rss.xml",
       "note": "Перепечатки УРСВ с документом и сообщения с авторством администрации Шахт"
@@ -56,11 +56,11 @@
       "url": "https://newsrostov.ru/rss.xml",
       "readStatus": "ok",
       "coverage": "partial",
-      "posts": 48,
+      "posts": 49,
       "matchingPosts": 0,
       "lastPostAt": null,
       "note": "Перепечатки сообщений Донэнерго через MAX / администрацию; не полная лента отключений",
-      "checkedAt": "2026-12-30T22:59:04.049887+00:00"
+      "checkedAt": "2026-12-31T03:35:12.335387+00:00"
     },
     {
       "id": "power_repost_don",
@@ -72,7 +72,7 @@
       "matchingPosts": 0,
       "lastPostAt": null,
       "note": "Перепечатки сообщений Донэнерго через MAX / администрацию; не полная лента отключений",
-      "checkedAt": "2026-12-30T22:59:04.049887+00:00"
+      "checkedAt": "2026-12-31T03:35:12.335387+00:00"
     },
     {
       "id": "power_city",
@@ -84,7 +84,7 @@
       "matchingPosts": 0,
       "lastPostAt": null,
       "note": "Официальный канал администрации Шахт; отбираются только адресные сообщения о свете",
-      "checkedAt": "2026-12-30T22:59:04.049887+00:00"
+      "checkedAt": "2026-12-31T03:35:12.335387+00:00"
     },
     {
       "id": "gas_city",
@@ -96,7 +96,7 @@
       "matchingPosts": 0,
       "lastPostAt": null,
       "note": "Официальный канал администрации Шахт; отбираются только адресные сообщения о газе",
-      "checkedAt": "2026-12-30T22:59:04.049887+00:00"
+      "checkedAt": "2026-12-31T03:35:12.335387+00:00"
     },
     {
       "id": "gas",
@@ -106,7 +106,7 @@
       "posts": 0,
       "lastPostAt": null,
       "note": "Официальный сайт доступен, но адресная лента отключений газа не подтверждена; автоматических тревог по газу пока нет",
-      "checkedAt": "2026-12-30T22:59:04.049887+00:00"
+      "checkedAt": "2026-12-31T03:35:12.335387+00:00"
     },
     {
       "id": "mchs",
@@ -115,7 +115,7 @@
       "coverage": "partial",
       "transport": "regional_max",
       "url": "https://max.ru/id6164228703_gos",
-      "checkedAt": "2026-12-30T22:58:43.614000+00:00",
+      "checkedAt": "2026-12-31T03:32:51.380000+00:00",
       "matchingPosts": 0,
       "note": "Основная RSS-лента МЧС недоступна или устарела. Резерв — официальный канал МЧС в MAX через «Дон под контролем». Показаны проверенные предупреждения для Шахт и всей области. Охват частичный."
     },
@@ -124,20 +124,20 @@
       "status": "ok",
       "transport": "direct_https",
       "url": "https://donenergo.ru/grafik-otklyucheniy/61/1/",
-      "checkedAt": "2026-12-30T23:00:27.815293+00:00",
+      "checkedAt": "2026-12-31T03:36:36.324772+00:00",
       "lastPostAt": null,
       "posts": 1,
       "matchingPosts": 0,
       "note": "Прямой официальный график ШМЭС. Отсутствие плановых работ не исключает аварии.",
       "noPlannedWorkNotices": [],
       "tlsVerified": true,
-      "contentSha256": "4fb5e67958ab4e51403a3de5e35cf207b471614d5e9d641e5f2ec413494b1803",
-      "durationSeconds": 1.64
+      "contentSha256": "852dbef9dcc204b85aac9ae1b7fdc4b37c60ec8765d595c81e31cd201a344a94",
+      "durationSeconds": 1.98
     },
     {
       "id": "max_city",
       "url": "https://max.ru/shakhtygorod",
-      "checkedAt": "2026-12-30T23:00:27.815293+00:00",
+      "checkedAt": "2026-12-31T03:36:36.324772+00:00",
       "status": "ok",
       "readStatus": "ok",
       "coverage": "partial",
@@ -150,7 +150,7 @@
     {
       "id": "max_water",
       "url": "https://max.ru/id6167110467_gos",
-      "checkedAt": "2026-12-30T23:00:27.815293+00:00",
+      "checkedAt": "2026-12-31T03:36:36.324772+00:00",
       "status": "ok",
       "readStatus": "ok",
       "coverage": "partial",
@@ -163,225 +163,18 @@
     {
       "id": "max_power",
       "url": "https://max.ru/id6163089292_biz",
-      "checkedAt": "2026-12-30T23:00:27.815293+00:00",
+      "checkedAt": "2026-12-31T03:36:36.324772+00:00",
       "status": "ok",
       "readStatus": "ok",
       "coverage": "partial",
       "transport": "max_user_session",
       "posts": 100,
-      "matchingPosts": 72,
-      "lastPostAt": "2026-12-30T07:45:02.385000+00:00",
+      "matchingPosts": 73,
+      "lastPostAt": "2026-12-30T23:10:04.368000+00:00",
       "note": "Прочитано через пользовательскую сессию MAX: до 100 последних публикаций. Полнота не гарантируется."
     }
   ],
-  "events": [
-    {
-      "id": "power-direct-154e09c87ed4ae5bd4",
-      "category": "power",
-      "kind": "planned",
-      "status": "unconfirmed",
-      "sourceId": "power_direct",
-      "source": "Донэнерго · официальный график ШМЭС",
-      "origin": "official_site",
-      "url": "https://donenergo.ru/grafik-otklyucheniy/61/1/",
-      "officialUrl": "https://donenergo.ru/grafik-otklyucheniy/61/1/",
-      "publishedAt": null,
-      "observedAt": "2026-12-30T02:46:10.654584+00:00",
-      "start": "2026-12-29T13:00:00+03:00",
-      "end": "2026-12-29T17:00:00+03:00",
-      "startBasis": "explicit",
-      "endBasis": "scheduled",
-      "title": "Плановое отключение электричества",
-      "description": "Работы для исключения аварийных ситуаций на оборудовании ВЛ-10 кВ Л-6ф2",
-      "fullText": "г. Шахты\nпер. Морской 28-80, 25-89; пер. Украинский 1-49, 2-10; ул. Каштановая 1-17, 2-14 Б;    \nул. Тбилисская 2-28; ул. Телеграфная 24-60, 23-29; ул. Пограничная 6 Б-28, 23-45;            \nул. Одоевского 1-55, 2-48; ул. Мирошникова 1-51, 2-48; ул. Серпуховская 1-13, 2-34;          \nул. Пирогова 1-21, 2-20; пер. Коминтерна 1-31, 2-18; пер. Казанский 3-31, 8-24;          \nпер. Связной 1-13, 2-4; пер. Кронштадский 1-11, 2-10; пер. Курский 2-2 Д, 7-15\n29.12.26 13=00 — 29.12.26 17=00\nРаботы для исключения аварийных ситуаций на оборудовании ВЛ-10 кВ Л-6ф2\n",
-      "affected": [
-        {
-          "street": "пер. Морской",
-          "houses": [
-            "28-80",
-            "25-89"
-          ]
-        },
-        {
-          "street": "пер. Украинский",
-          "houses": [
-            "1-49",
-            "2-10"
-          ]
-        },
-        {
-          "street": "ул. Каштановая 1-17, 2-14 Б",
-          "houses": []
-        },
-        {
-          "street": "ул. Тбилисская",
-          "houses": [
-            "2-28"
-          ]
-        },
-        {
-          "street": "ул. Телеграфная",
-          "houses": [
-            "24-60",
-            "23-29"
-          ]
-        },
-        {
-          "street": "ул. Пограничная 6 Б-",
-          "houses": [
-            "28",
-            "23-45"
-          ]
-        },
-        {
-          "street": "ул. Одоевского",
-          "houses": [
-            "1-55",
-            "2-48"
-          ]
-        },
-        {
-          "street": "ул. Мирошникова",
-          "houses": [
-            "1-51",
-            "2-48"
-          ]
-        },
-        {
-          "street": "ул. Серпуховская",
-          "houses": [
-            "1-13",
-            "2-34"
-          ]
-        },
-        {
-          "street": "ул. Пирогова",
-          "houses": [
-            "1-21",
-            "2-20"
-          ]
-        },
-        {
-          "street": "пер. Коминтерна",
-          "houses": [
-            "1-31",
-            "2-18"
-          ]
-        },
-        {
-          "street": "пер. Казанский",
-          "houses": [
-            "3-31",
-            "8-24"
-          ]
-        },
-        {
-          "street": "пер. Связной",
-          "houses": [
-            "1-13",
-            "2-4"
-          ]
-        },
-        {
-          "street": "пер. Кронштадский",
-          "houses": [
-            "1-11",
-            "2-10"
-          ]
-        },
-        {
-          "street": "пер. Курский 2-2 Д",
-          "houses": [
-            "7-15"
-          ]
-        }
-      ],
-      "unmappedAreaText": [],
-      "requiresReview": false,
-      "point": null,
-      "precision": "street",
-      "lastConfirmedAt": "2026-12-30T02:46:10.654584+00:00",
-      "retainUntil": "2026-12-31T05:00:00+03:00",
-      "retained": true
-    },
-    {
-      "id": "power-direct-fa15d880ed37e478af",
-      "category": "power",
-      "kind": "planned",
-      "status": "unconfirmed",
-      "sourceId": "power_direct",
-      "source": "Донэнерго · официальный график ШМЭС",
-      "origin": "official_site",
-      "url": "https://donenergo.ru/grafik-otklyucheniy/61/1/",
-      "officialUrl": "https://donenergo.ru/grafik-otklyucheniy/61/1/",
-      "publishedAt": null,
-      "observedAt": "2026-12-30T02:46:10.654584+00:00",
-      "start": "2026-12-29T09:00:00+03:00",
-      "end": "2026-12-29T16:00:00+03:00",
-      "startBasis": "explicit",
-      "endBasis": "scheduled",
-      "title": "Плановое отключение электричества",
-      "description": "Работы для исключения аварийных ситуаций на оборудовании ТП-642",
-      "fullText": "г. Шахты\nул. Нариманова 1-36; ул. Шевцовой 1-70; пер. Водопроводный 1-15; ул. Багратиона 2-26; пер. Верхоянский 1-16; пер. Малый 1-15; пер. Капустина 10-18; пер. Дундича 1-8\n29.12.26 09=00 — 29.12.26 16=00\nРаботы для исключения аварийных ситуаций на оборудовании ТП-642\n",
-      "affected": [
-        {
-          "street": "ул. Нариманова",
-          "houses": [
-            "1-36"
-          ]
-        },
-        {
-          "street": "ул. Шевцовой",
-          "houses": [
-            "1-70"
-          ]
-        },
-        {
-          "street": "пер. Водопроводный",
-          "houses": [
-            "1-15"
-          ]
-        },
-        {
-          "street": "ул. Багратиона",
-          "houses": [
-            "2-26"
-          ]
-        },
-        {
-          "street": "пер. Верхоянский",
-          "houses": [
-            "1-16"
-          ]
-        },
-        {
-          "street": "пер. Малый",
-          "houses": [
-            "1-15"
-          ]
-        },
-        {
-          "street": "пер. Капустина",
-          "houses": [
-            "10-18"
-          ]
-        },
-        {
-          "street": "пер. Дундича",
-          "houses": [
-            "1-8"
-          ]
-        }
-      ],
-      "unmappedAreaText": [],
-      "requiresReview": false,
-      "point": null,
-      "precision": "street",
-      "lastConfirmedAt": "2026-12-30T02:46:10.654584+00:00",
-      "retainUntil": "2026-12-31T04:00:00+03:00",
-      "retained": true
-    }
-  ],
+  "events": [],
   "archive": [
     {
       "id": "city-repost/7ff5205fe82e7fe705ba",

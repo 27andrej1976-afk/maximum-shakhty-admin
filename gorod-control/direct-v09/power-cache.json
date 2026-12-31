@@ -1,269 +1,6 @@
 {
   "events": [
     {
-      "id": "power-direct-154e09c87ed4ae5bd4",
-      "category": "power",
-      "kind": "planned",
-      "status": "unconfirmed",
-      "sourceId": "power_direct",
-      "source": "Донэнерго · официальный график ШМЭС",
-      "origin": "official_site",
-      "url": "https://donenergo.ru/grafik-otklyucheniy/61/1/",
-      "officialUrl": "https://donenergo.ru/grafik-otklyucheniy/61/1/",
-      "publishedAt": null,
-      "observedAt": "2026-12-30T02:46:10.654584+00:00",
-      "start": "2026-12-29T13:00:00+03:00",
-      "end": "2026-12-29T17:00:00+03:00",
-      "startBasis": "explicit",
-      "endBasis": "scheduled",
-      "title": "Плановое отключение электричества",
-      "description": "Работы для исключения аварийных ситуаций на оборудовании ВЛ-10 кВ Л-6ф2",
-      "fullText": "г. Шахты\nпер. Морской 28-80, 25-89; пер. Украинский 1-49, 2-10; ул. Каштановая 1-17, 2-14 Б;    \nул. Тбилисская 2-28; ул. Телеграфная 24-60, 23-29; ул. Пограничная 6 Б-28, 23-45;            \nул. Одоевского 1-55, 2-48; ул. Мирошникова 1-51, 2-48; ул. Серпуховская 1-13, 2-34;          \nул. Пирогова 1-21, 2-20; пер. Коминтерна 1-31, 2-18; пер. Казанский 3-31, 8-24;          \nпер. Связной 1-13, 2-4; пер. Кронштадский 1-11, 2-10; пер. Курский 2-2 Д, 7-15\n29.12.26 13=00 — 29.12.26 17=00\nРаботы для исключения аварийных ситуаций на оборудовании ВЛ-10 кВ Л-6ф2\n",
-      "affected": [
-        {
-          "street": "пер. Морской",
-          "houses": [
-            "28-80",
-            "25-89"
-          ]
-        },
-        {
-          "street": "пер. Украинский",
-          "houses": [
-            "1-49",
-            "2-10"
-          ]
-        },
-        {
-          "street": "ул. Каштановая 1-17, 2-14 Б",
-          "houses": []
-        },
-        {
-          "street": "ул. Тбилисская",
-          "houses": [
-            "2-28"
-          ]
-        },
-        {
-          "street": "ул. Телеграфная",
-          "houses": [
-            "24-60",
-            "23-29"
-          ]
-        },
-        {
-          "street": "ул. Пограничная 6 Б-",
-          "houses": [
-            "28",
-            "23-45"
-          ]
-        },
-        {
-          "street": "ул. Одоевского",
-          "houses": [
-            "1-55",
-            "2-48"
-          ]
-        },
-        {
-          "street": "ул. Мирошникова",
-          "houses": [
-            "1-51",
-            "2-48"
-          ]
-        },
-        {
-          "street": "ул. Серпуховская",
-          "houses": [
-            "1-13",
-            "2-34"
-          ]
-        },
-        {
-          "street": "ул. Пирогова",
-          "houses": [
-            "1-21",
-            "2-20"
-          ]
-        },
-        {
-          "street": "пер. Коминтерна",
-          "houses": [
-            "1-31",
-            "2-18"
-          ]
-        },
-        {
-          "street": "пер. Казанский",
-          "houses": [
-            "3-31",
-            "8-24"
-          ]
-        },
-        {
-          "street": "пер. Связной",
-          "houses": [
-            "1-13",
-            "2-4"
-          ]
-        },
-        {
-          "street": "пер. Кронштадский",
-          "houses": [
-            "1-11",
-            "2-10"
-          ]
-        },
-        {
-          "street": "пер. Курский 2-2 Д",
-          "houses": [
-            "7-15"
-          ]
-        }
-      ],
-      "unmappedAreaText": [],
-      "requiresReview": false,
-      "point": null,
-      "precision": "street",
-      "lastConfirmedAt": "2026-12-30T02:46:10.654584+00:00",
-      "retainUntil": "2026-12-31T05:00:00+03:00",
-      "retained": true
-    },
-    {
-      "id": "power-direct-fa15d880ed37e478af",
-      "category": "power",
-      "kind": "planned",
-      "status": "unconfirmed",
-      "sourceId": "power_direct",
-      "source": "Донэнерго · официальный график ШМЭС",
-      "origin": "official_site",
-      "url": "https://donenergo.ru/grafik-otklyucheniy/61/1/",
-      "officialUrl": "https://donenergo.ru/grafik-otklyucheniy/61/1/",
-      "publishedAt": null,
-      "observedAt": "2026-12-30T02:46:10.654584+00:00",
-      "start": "2026-12-29T09:00:00+03:00",
-      "end": "2026-12-29T16:00:00+03:00",
-      "startBasis": "explicit",
-      "endBasis": "scheduled",
-      "title": "Плановое отключение электричества",
-      "description": "Работы для исключения аварийных ситуаций на оборудовании ТП-642",
-      "fullText": "г. Шахты\nул. Нариманова 1-36; ул. Шевцовой 1-70; пер. Водопроводный 1-15; ул. Багратиона 2-26; пер. Верхоянский 1-16; пер. Малый 1-15; пер. Капустина 10-18; пер. Дундича 1-8\n29.12.26 09=00 — 29.12.26 16=00\nРаботы для исключения аварийных ситуаций на оборудовании ТП-642\n",
-      "affected": [
-        {
-          "street": "ул. Нариманова",
-          "houses": [
-            "1-36"
-          ]
-        },
-        {
-          "street": "ул. Шевцовой",
-          "houses": [
-            "1-70"
-          ]
-        },
-        {
-          "street": "пер. Водопроводный",
-          "houses": [
-            "1-15"
-          ]
-        },
-        {
-          "street": "ул. Багратиона",
-          "houses": [
-            "2-26"
-          ]
-        },
-        {
-          "street": "пер. Верхоянский",
-          "houses": [
-            "1-16"
-          ]
-        },
-        {
-          "street": "пер. Малый",
-          "houses": [
-            "1-15"
-          ]
-        },
-        {
-          "street": "пер. Капустина",
-          "houses": [
-            "10-18"
-          ]
-        },
-        {
-          "street": "пер. Дундича",
-          "houses": [
-            "1-8"
-          ]
-        }
-      ],
-      "unmappedAreaText": [],
-      "requiresReview": false,
-      "point": null,
-      "precision": "street",
-      "lastConfirmedAt": "2026-12-30T02:46:10.654584+00:00",
-      "retainUntil": "2026-12-31T04:00:00+03:00",
-      "retained": true
-    },
-    {
-      "id": "restore-water-max_water/117869830229090044",
-      "publishedAt": "2026-12-29T13:27:56.298000+00:00",
-      "kind": "resolved",
-      "start": null,
-      "end": null,
-      "startBasis": "unknown",
-      "endBasis": "unknown",
-      "resolvedAt": "2026-12-29T16:20:00+03:00",
-      "workSite": "пер арктический|3",
-      "url": "https://max.ru/id6167110467_gos",
-      "officialUrl": "https://max.ru/id6167110467_gos",
-      "source": "ГУП РО «УРСВ»",
-      "origin": "official_max",
-      "text": "Филиал \"Шахтинский\" сообщает:\n\n⚠️ Работы завершены\n\n🔧 Причина\nВ 16-20 час. 29.12.2026 г. аварийно-восстановительные работы на трубопроводе по адресу: пер. Арктический, д. 3  завершены. Водоснабжение восстановлено.\n\n🗺️ Адреса:\nг Шахты, Арктический пер\nг Шахты, ул Прокатная\nг Шахты, ул 50 лет ВЛКСМ\nг Шахты, пр-кт Победа Революции\nг Шахты, пер Коновалова\nг Шахты, Газетный пер\nг Шахты, Пришахтный пер\n\n🔗 Подробнее: https://rovodokanal.ru/emergency-alerts/2268",
-      "textSha256": "6b58299b66371b03cb49662f4510abda87ea01becc7b8ce39d56f77339c4da5c",
-      "affected": [
-        {
-          "street": "пер Арктический",
-          "houses": []
-        },
-        {
-          "street": "ул Прокатная",
-          "houses": []
-        },
-        {
-          "street": "ул 50 лет ВЛКСМ",
-          "houses": []
-        },
-        {
-          "street": "проспект Победа Революции",
-          "houses": []
-        },
-        {
-          "street": "пер Коновалова",
-          "houses": []
-        },
-        {
-          "street": "пер Газетный",
-          "houses": []
-        },
-        {
-          "street": "пер Пришахтный",
-          "houses": []
-        }
-      ],
-      "zones": [],
-      "unmappedAreaText": [],
-      "sourceId": "max_water",
-      "reviewRequired": false,
-      "requiresReview": false,
-      "category": "water",
-      "status": "resolved",
-      "lastConfirmedAt": "2026-12-30T23:00:27.815293+00:00",
-      "retainUntil": "2026-12-31T01:27:56.298000+00:00",
-      "retained": false
-    },
-    {
       "id": "restore-water-max_water/117870603220179896",
       "publishedAt": "2026-12-29T16:44:31.206000+00:00",
       "kind": "resolved",
@@ -302,7 +39,7 @@
       "requiresReview": false,
       "category": "water",
       "status": "resolved",
-      "lastConfirmedAt": "2026-12-30T23:00:27.815293+00:00",
+      "lastConfirmedAt": "2026-12-31T03:36:36.324772+00:00",
       "retainUntil": "2026-12-31T04:44:31.206000+00:00",
       "retained": false
     },
@@ -339,7 +76,7 @@
       "requiresReview": false,
       "category": "water",
       "status": "resolved",
-      "lastConfirmedAt": "2026-12-30T23:00:27.815293+00:00",
+      "lastConfirmedAt": "2026-12-31T03:36:36.324772+00:00",
       "retainUntil": "2026-12-31T04:54:01.190000+00:00",
       "retained": false
     },
@@ -400,7 +137,7 @@
       "requiresReview": false,
       "category": "water",
       "status": "resolved",
-      "lastConfirmedAt": "2026-12-30T23:00:27.815293+00:00",
+      "lastConfirmedAt": "2026-12-31T03:36:36.324772+00:00",
       "retainUntil": "2026-12-31T22:34:06.297000+00:00",
       "retained": false
     },
@@ -469,7 +206,7 @@
       "requiresReview": false,
       "category": "water",
       "status": "resolved",
-      "lastConfirmedAt": "2026-12-30T23:00:27.815293+00:00",
+      "lastConfirmedAt": "2026-12-31T03:36:36.324772+00:00",
       "retainUntil": "2027-01-01T02:54:06.675000+00:00",
       "retained": false
     }
