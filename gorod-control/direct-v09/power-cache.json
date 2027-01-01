@@ -55,77 +55,8 @@
       "requiresReview": false,
       "point": null,
       "precision": "street",
-      "lastConfirmedAt": "2027-01-01T00:46:33.550158+00:00",
+      "lastConfirmedAt": "2027-01-01T07:43:46.407662+00:00",
       "retainUntil": "2027-01-02T04:50:00+03:00",
-      "retained": false
-    },
-    {
-      "id": "restore-water-max_water/117875831385315110",
-      "publishedAt": "2026-12-30T14:54:06.675000+00:00",
-      "kind": "resolved",
-      "start": null,
-      "end": null,
-      "startBasis": "unknown",
-      "endBasis": "unknown",
-      "resolvedAt": "2026-12-30T17:45:00+03:00",
-      "workSite": "ул горбачева|5",
-      "url": "https://max.ru/id6167110467_gos",
-      "officialUrl": "https://max.ru/id6167110467_gos",
-      "source": "ГУП РО «УРСВ»",
-      "origin": "official_max",
-      "text": "Филиал \"Шахтинский\" сообщает:\n\n⚠️ Работы завершены\n\n🔧 Причина\nВ 17-45  час. 30.12.2026 г. аварийно-восстановительные работы на трубопроводе по адресу: ул.Горбачева, д. 5  завершены.   Водоснабжение восстановлено.\n\n🗺️ Адреса:\nг Шахты, пер Горбачева\nг Шахты, ул Столичная\nг Шахты, Терешковой пер\nг Шахты, ул Неглинская\nг Шахты, ул Ильюшина\nг Шахты, пр-кт Ленинского Комсомола\nг Шахты, Алмазный пер\nг Шахты, Сокольнический пер\nг Шахты, Пламенный пер\nг Шахты, Ковровый пер\n\n🔗 Подробнее: https://rovodokanal.ru/emergency-alerts/2286",
-      "textSha256": "bcc8b0dce57bf62f7b56e0628c58d6612be8ed04f65eb99ca8efb516d06b16fc",
-      "affected": [
-        {
-          "street": "пер Горбачева",
-          "houses": []
-        },
-        {
-          "street": "ул Столичная",
-          "houses": []
-        },
-        {
-          "street": "пер Терешковой",
-          "houses": []
-        },
-        {
-          "street": "ул Неглинская",
-          "houses": []
-        },
-        {
-          "street": "ул Ильюшина",
-          "houses": []
-        },
-        {
-          "street": "проспект Ленинского Комсомола",
-          "houses": []
-        },
-        {
-          "street": "пер Алмазный",
-          "houses": []
-        },
-        {
-          "street": "пер Сокольнический",
-          "houses": []
-        },
-        {
-          "street": "пер Пламенный",
-          "houses": []
-        },
-        {
-          "street": "пер Ковровый",
-          "houses": []
-        }
-      ],
-      "zones": [],
-      "unmappedAreaText": [],
-      "sourceId": "max_water",
-      "reviewRequired": false,
-      "requiresReview": false,
-      "category": "water",
-      "status": "resolved",
-      "lastConfirmedAt": "2027-01-01T00:46:33.550158+00:00",
-      "retainUntil": "2027-01-01T02:54:06.675000+00:00",
       "retained": false
     }
   ]
