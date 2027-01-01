@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "version": "0.9.0-test",
-  "checkedAt": "2027-01-01T16:12:10.078350+00:00",
+  "checkedAt": "2027-01-01T22:19:38.986864+00:00",
   "coverage": "partial",
   "sources": [
     {
@@ -12,48 +12,67 @@
       "lastPostAt": "2026-12-31T11:03:25+00:00",
       "url": "https://t.me/s/admshakhty",
       "note": "Публичные публикации администрации Шахт",
-      "checkedAt": "2027-01-01T16:07:32.248548+00:00"
+      "checkedAt": "2027-01-01T22:18:10.354115+00:00"
     },
     {
       "id": "water_kvu",
       "url": "https://kvu.su/utilities/rss.xml",
-      "checkedAt": "2027-01-01T16:07:32.248548+00:00",
+      "checkedAt": "2027-01-01T22:18:10.354115+00:00",
       "coverage": "partial",
-      "status": "error",
-      "posts": 0,
-      "note": "Не удалось прочитать RSS КВУ: <urlopen error timed out>"
+      "status": "ok",
+      "readStatus": "ok",
+      "posts": 10,
+      "matchingPosts": 2,
+      "lastPostAt": "2026-12-27T11:03:09+03:00",
+      "note": "Публикации СМИ об отключениях воды; не прямая лента водоканала"
     },
     {
       "id": "repost_rostov",
-      "status": "error",
-      "posts": 0,
+      "status": "ok",
+      "readStatus": "ok",
+      "coverage": "partial",
+      "posts": 48,
+      "matchingPosts": 0,
+      "checkedAt": "2027-01-01T22:18:10.354115+00:00",
+      "lastPostAt": null,
       "url": "https://newsrostov.ru/rss.xml",
-      "note": "<urlopen error timed out>",
-      "checkedAt": "2027-01-01T16:07:32.248548+00:00"
+      "note": "Перепечатки УРСВ с документом и сообщения с авторством администрации Шахт"
     },
     {
       "id": "repost_don",
-      "status": "error",
-      "posts": 0,
+      "status": "ok",
+      "readStatus": "ok",
+      "coverage": "partial",
+      "posts": 200,
+      "matchingPosts": 1,
+      "checkedAt": "2027-01-01T22:18:10.354115+00:00",
+      "lastPostAt": "2027-01-01T13:04:16+03:00",
       "url": "https://news-don.ru/rss.xml",
-      "note": "<urlopen error timed out>",
-      "checkedAt": "2027-01-01T16:07:32.248548+00:00"
+      "note": "Перепечатки УРСВ с документом и сообщения с авторством администрации Шахт"
     },
     {
       "id": "power_repost_rostov",
-      "status": "error",
+      "status": "partial",
       "url": "https://newsrostov.ru/rss.xml",
-      "posts": 0,
-      "note": "Нет доступа к RSS: <urlopen error timed out>",
-      "checkedAt": "2027-01-01T16:09:23.481812+00:00"
+      "readStatus": "ok",
+      "coverage": "partial",
+      "posts": 48,
+      "matchingPosts": 0,
+      "lastPostAt": null,
+      "note": "Перепечатки сообщений Донэнерго через MAX / администрацию; не полная лента отключений",
+      "checkedAt": "2027-01-01T22:18:16.689732+00:00"
     },
     {
       "id": "power_repost_don",
-      "status": "error",
+      "status": "partial",
       "url": "https://news-don.ru/rss.xml",
-      "posts": 0,
-      "note": "Нет доступа к RSS: <urlopen error timed out>",
-      "checkedAt": "2027-01-01T16:09:23.481812+00:00"
+      "readStatus": "ok",
+      "coverage": "partial",
+      "posts": 200,
+      "matchingPosts": 0,
+      "lastPostAt": null,
+      "note": "Перепечатки сообщений Донэнерго через MAX / администрацию; не полная лента отключений",
+      "checkedAt": "2027-01-01T22:18:16.689732+00:00"
     },
     {
       "id": "power_city",
@@ -65,7 +84,7 @@
       "matchingPosts": 0,
       "lastPostAt": null,
       "note": "Официальный канал администрации Шахт; отбираются только адресные сообщения о свете",
-      "checkedAt": "2027-01-01T16:09:23.481812+00:00"
+      "checkedAt": "2027-01-01T22:18:16.689732+00:00"
     },
     {
       "id": "gas_city",
@@ -77,7 +96,7 @@
       "matchingPosts": 0,
       "lastPostAt": null,
       "note": "Официальный канал администрации Шахт; отбираются только адресные сообщения о газе",
-      "checkedAt": "2027-01-01T16:09:23.481812+00:00"
+      "checkedAt": "2027-01-01T22:18:16.689732+00:00"
     },
     {
       "id": "gas",
@@ -87,29 +106,38 @@
       "posts": 0,
       "lastPostAt": null,
       "note": "Официальный сайт доступен, но адресная лента отключений газа не подтверждена; автоматических тревог по газу пока нет",
-      "checkedAt": "2027-01-01T16:09:23.481812+00:00"
+      "checkedAt": "2027-01-01T22:18:16.689732+00:00"
     },
     {
       "id": "mchs",
-      "status": "error",
-      "url": "https://61.mchs.gov.ru/deyatelnost/press-centr/operativnaya-informaciya/rss",
-      "posts": 0,
-      "note": "Не удалось получить официальный RSS МЧС: <urlopen error timed out>; резерв МЧС не подтверждён: <urlopen error timed out>",
-      "checkedAt": "2027-01-01T16:09:23.481812+00:00"
+      "status": "partial",
+      "readStatus": "ok",
+      "coverage": "partial",
+      "transport": "regional_max",
+      "url": "https://max.ru/id6164228703_gos",
+      "checkedAt": "2027-01-01T22:17:40.712000+00:00",
+      "matchingPosts": 0,
+      "note": "Основная RSS-лента МЧС недоступна или устарела. Резерв — официальный канал МЧС в MAX через «Дон под контролем». Показаны проверенные предупреждения для Шахт и всей области. Охват частичный."
     },
     {
       "id": "power_direct",
-      "status": "error",
+      "status": "ok",
+      "transport": "direct_https",
       "url": "https://donenergo.ru/grafik-otklyucheniy/61/1/",
-      "checkedAt": "2027-01-01T16:12:10.078350+00:00",
-      "posts": 0,
-      "note": "Не удалось прочитать официальный график: <urlopen error timed out>",
-      "tlsVerified": true
+      "checkedAt": "2027-01-01T22:19:38.986864+00:00",
+      "lastPostAt": null,
+      "posts": 1,
+      "matchingPosts": 0,
+      "note": "Прямой официальный график ШМЭС. Отсутствие плановых работ не исключает аварии.",
+      "noPlannedWorkNotices": [],
+      "tlsVerified": true,
+      "contentSha256": "8f9a853a23fae98876af33c4f7ea404dbd65fcffd7a2d73ed43f5c9737b76f08",
+      "durationSeconds": 1.5
     },
     {
       "id": "max_city",
       "url": "https://max.ru/shakhtygorod",
-      "checkedAt": "2027-01-01T16:12:10.078350+00:00",
+      "checkedAt": "2027-01-01T22:19:38.986864+00:00",
       "status": "ok",
       "readStatus": "ok",
       "coverage": "partial",
@@ -122,7 +150,7 @@
     {
       "id": "max_water",
       "url": "https://max.ru/id6167110467_gos",
-      "checkedAt": "2027-01-01T16:12:10.078350+00:00",
+      "checkedAt": "2027-01-01T22:19:38.986864+00:00",
       "status": "ok",
       "readStatus": "ok",
       "coverage": "partial",
@@ -135,7 +163,7 @@
     {
       "id": "max_power",
       "url": "https://max.ru/id6163089292_biz",
-      "checkedAt": "2027-01-01T16:12:10.078350+00:00",
+      "checkedAt": "2027-01-01T22:19:38.986864+00:00",
       "status": "ok",
       "readStatus": "ok",
       "coverage": "partial",
@@ -202,13 +230,24 @@
       "requiresReview": false,
       "point": null,
       "precision": "street",
-      "lastConfirmedAt": "2027-01-01T16:12:10.078350+00:00",
+      "lastConfirmedAt": "2027-01-01T22:19:38.986864+00:00",
       "retainUntil": "2027-01-02T04:50:00+03:00",
       "retained": false,
-      "observedAt": "2027-01-01T16:09:23.481812+00:00"
+      "observedAt": "2027-01-01T22:18:16.689732+00:00"
     }
   ],
   "archive": [
+    {
+      "id": "city-repost/7b1e3359fad48e6bc3a8",
+      "publishedAt": "2027-01-01T13:04:16+03:00",
+      "text": "В Шахтах проводят ремонт трубопровода на улице Заветы Ильича\nВ связи с проведением аварийных работ по адресу: ул. Заветы Ильича д. 30 с 12-35 час. 1 января снижено давление при подаче воды.\nС нестабильным водоснабжением адреса:\nул. Погодина\nул. Благотворная\nул. Заветы Ильича\nул. Руставели\nул. Ялтинская\nул. Бобровской\nул. Латугина\nул. Молодежная\nул. Покрышкина\nул. Райниса\nул. Вышинского\nпер. Гавриловский\nул. Есенина\nпер. Щедрина\nпер. Марата.\nОриентировочное время завершения работ 17-00 часов 1 января.\nПодвоз воды будет осуществляться по заявкам абонентов. Телефон диспетчерской службы ГУП РО УРСВ88632855777 (многоканальный).\n#Шахты #ЖКХ #водоснабжение #АдминистрацияШахты",
+      "url": "https://news-don.ru/society/2027/01/01/168618.html",
+      "officialUrl": null,
+      "origin": "municipal_repost",
+      "source": "Администрация города Шахты — перепечатка",
+      "sourceId": "repost_don",
+      "mirror": "news-don.ru"
+    },
     {
       "id": "city-repost/7ff5205fe82e7fe705ba",
       "publishedAt": "2026-12-28T11:12:14+03:00",
@@ -632,7 +671,7 @@
     }
   ],
   "normalization": {
-    "duplicatePublications": 6,
+    "duplicatePublications": 7,
     "revisionConflicts": [],
     "unlinked": [
       {

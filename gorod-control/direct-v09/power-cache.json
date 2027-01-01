@@ -55,7 +55,7 @@
       "requiresReview": false,
       "point": null,
       "precision": "street",
-      "lastConfirmedAt": "2027-01-01T16:12:10.078350+00:00",
+      "lastConfirmedAt": "2027-01-01T22:19:38.986864+00:00",
       "retainUntil": "2027-01-02T04:50:00+03:00",
       "retained": false
     },
@@ -148,17 +148,19 @@
       "revision": 1,
       "evidence": [
         "https://max.ru/shakhtygorod",
+        "https://news-don.ru/society/2027/01/01/168618.html",
         "https://max.ru/id6167110467_gos"
       ],
       "updates": [
         "max_city/117885993229842401",
+        "city-repost/7b1e3359fad48e6bc3a8",
         "max_water/117886834249644902"
       ],
       "point": null,
       "precision": "street",
       "description": "В Шахтах проводят ремонт трубопровода на улице Заветы Ильича В связи с проведением аварийных работ по адресу: ул. Заветы Ильича д. 30 с 12-35 час. 1 января снижено давление при подаче воды. С нестабильным водоснабжением адреса: ул. Погодина ул. Благотворная ул. Заветы Ильича ул. Руставели ул. Ялтинская ул. Бобровской ул. Латугина ул. Молодежная ул. Покрышкина ул. Райниса ул. Вышинского пер. Гавриловский ул. Есенина пер. Щедрина пер. Мар",
       "title": "Ограничение водоснабжения",
-      "lastConfirmedAt": "2027-01-01T16:12:10.078350+00:00",
+      "lastConfirmedAt": "2027-01-01T22:19:38.986864+00:00",
       "retainUntil": "2027-01-03T05:00:00+03:00",
       "retained": false
     },
@@ -247,7 +249,7 @@
       "requiresReview": false,
       "category": "water",
       "status": "resolved",
-      "lastConfirmedAt": "2027-01-01T16:12:10.078350+00:00",
+      "lastConfirmedAt": "2027-01-01T22:19:38.986864+00:00",
       "retainUntil": "2027-01-03T01:32:17.061000+00:00",
       "retained": false
     },
@@ -290,7 +292,7 @@
       "requiresReview": false,
       "category": "water",
       "status": "resolved",
-      "lastConfirmedAt": "2027-01-01T16:12:10.078350+00:00",
+      "lastConfirmedAt": "2027-01-01T22:19:38.986864+00:00",
       "retainUntil": "2027-01-03T01:34:46.814000+00:00",
       "retained": false
     }
