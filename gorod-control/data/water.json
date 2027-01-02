@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "checkedAt": "2027-01-01T22:06:13.186964+00:00",
+  "checkedAt": "2027-01-02T02:39:12.864429+00:00",
   "events": [
     {
       "id": "water-city-repost-7b1e3359fad48e6bc3a8",
@@ -91,10 +91,12 @@
       "status": "unconfirmed",
       "revision": 1,
       "evidence": [
-        "https://news-don.ru/society/2027/01/01/168618.html"
+        "https://news-don.ru/society/2027/01/01/168618.html",
+        "https://newsrostov.ru/society/2027/01/01/624508.html"
       ],
       "updates": [
-        "city-repost/7b1e3359fad48e6bc3a8"
+        "city-repost/7b1e3359fad48e6bc3a8",
+        "city-repost/0eaa0aa5d91b5098e9a5"
       ],
       "point": null,
       "precision": "street",
@@ -2673,10 +2675,12 @@
       "status": "unconfirmed",
       "revision": 1,
       "evidence": [
-        "https://news-don.ru/society/2027/01/01/168618.html"
+        "https://news-don.ru/society/2027/01/01/168618.html",
+        "https://newsrostov.ru/society/2027/01/01/624508.html"
       ],
       "updates": [
-        "city-repost/7b1e3359fad48e6bc3a8"
+        "city-repost/7b1e3359fad48e6bc3a8",
+        "city-repost/0eaa0aa5d91b5098e9a5"
       ],
       "point": null,
       "precision": "street",
@@ -5334,10 +5338,95 @@
       "mirror": "news-don.ru",
       "reviewRequired": false,
       "requiresReview": false
+    },
+    {
+      "id": "city-repost/0eaa0aa5d91b5098e9a5",
+      "publishedAt": "2027-01-01T13:06:09+03:00",
+      "kind": "emergency",
+      "start": "2027-01-01T12:35:00+03:00",
+      "end": "2027-01-01T17:00:00+03:00",
+      "startBasis": "explicit",
+      "endBasis": "estimated",
+      "resolvedAt": null,
+      "workSite": "ул заветы ильича|30",
+      "url": "https://newsrostov.ru/society/2027/01/01/624508.html",
+      "officialUrl": null,
+      "source": "Администрация города Шахты — перепечатка",
+      "origin": "municipal_repost",
+      "text": "В Шахтах проводят ремонт трубопровода на улице Заветы Ильича\nВ связи с проведением аварийных работ по адресу: ул. Заветы Ильича д. 30 с 12-35 час. 1 января снижено давление при подаче воды.\nС нестабильным водоснабжением адреса:\nул. Погодина\nул. Благотворная\nул. Заветы Ильича\nул. Руставели\nул. Ялтинская\nул. Бобровской\nул. Латугина\nул. Молодежная\nул. Покрышкина\nул. Райниса\nул. Вышинского\nпер. Гавриловский\nул. Есенина\nпер. Щедрина\nпер. Марата.\nОриентировочное время завершения работ 17-00 часов 1 января.\nПодвоз воды будет осуществляться по заявкам абонентов. Телефон диспетчерской службы ГУП РО УРСВ88632855777 (многоканальный).\n#Шахты #ЖКХ #водоснабжение #АдминистрацияШахты",
+      "textSha256": "165d3012b8d9327587d820ad1e01de2ce7e6d085a661cf16a4ad91d154a8a53a",
+      "affected": [
+        {
+          "street": "ул Погодина",
+          "houses": []
+        },
+        {
+          "street": "ул Благотворная",
+          "houses": []
+        },
+        {
+          "street": "ул Заветы Ильича",
+          "houses": []
+        },
+        {
+          "street": "ул Руставели",
+          "houses": []
+        },
+        {
+          "street": "ул Ялтинская",
+          "houses": []
+        },
+        {
+          "street": "ул Бобровской",
+          "houses": []
+        },
+        {
+          "street": "ул Латугина",
+          "houses": []
+        },
+        {
+          "street": "ул Молодежная",
+          "houses": []
+        },
+        {
+          "street": "ул Покрышкина",
+          "houses": []
+        },
+        {
+          "street": "ул Райниса",
+          "houses": []
+        },
+        {
+          "street": "ул Вышинского",
+          "houses": []
+        },
+        {
+          "street": "пер Гавриловский",
+          "houses": []
+        },
+        {
+          "street": "ул Есенина",
+          "houses": []
+        },
+        {
+          "street": "пер Щедрина",
+          "houses": []
+        },
+        {
+          "street": "пер Марата",
+          "houses": []
+        }
+      ],
+      "zones": [],
+      "unmappedAreaText": [],
+      "sourceId": "repost_rostov",
+      "mirror": "newsrostov.ru",
+      "reviewRequired": false,
+      "requiresReview": false
     }
   ],
   "unlinked": [],
-  "duplicatePublications": 6,
+  "duplicatePublications": 7,
   "revisionConflicts": [],
   "coverage": "partial",
   "sources": [
@@ -5349,12 +5438,12 @@
       "lastPostAt": "2026-12-31T11:03:25+00:00",
       "url": "https://t.me/s/admshakhty",
       "note": "Публичные публикации администрации Шахт",
-      "checkedAt": "2027-01-01T22:06:08.160558+00:00"
+      "checkedAt": "2027-01-02T02:39:06.878592+00:00"
     },
     {
       "id": "water_kvu",
       "url": "https://kvu.su/utilities/rss.xml",
-      "checkedAt": "2027-01-01T22:06:08.160558+00:00",
+      "checkedAt": "2027-01-02T02:39:06.878592+00:00",
       "coverage": "partial",
       "status": "ok",
       "readStatus": "ok",
@@ -5368,10 +5457,10 @@
       "status": "ok",
       "readStatus": "ok",
       "coverage": "partial",
-      "posts": 48,
-      "matchingPosts": 0,
-      "checkedAt": "2027-01-01T22:06:08.160558+00:00",
-      "lastPostAt": null,
+      "posts": 200,
+      "matchingPosts": 1,
+      "checkedAt": "2027-01-02T02:39:06.878592+00:00",
+      "lastPostAt": "2027-01-01T13:06:09+03:00",
       "url": "https://newsrostov.ru/rss.xml",
       "note": "Перепечатки УРСВ с документом и сообщения с авторством администрации Шахт"
     },
@@ -5382,7 +5471,7 @@
       "coverage": "partial",
       "posts": 200,
       "matchingPosts": 1,
-      "checkedAt": "2027-01-01T22:06:08.160558+00:00",
+      "checkedAt": "2027-01-02T02:39:06.878592+00:00",
       "lastPostAt": "2027-01-01T13:04:16+03:00",
       "url": "https://news-don.ru/rss.xml",
       "note": "Перепечатки УРСВ с документом и сообщения с авторством администрации Шахт"
@@ -5393,7 +5482,7 @@
       "url": "https://newsrostov.ru/rss.xml",
       "readStatus": "ok",
       "coverage": "partial",
-      "posts": 48,
+      "posts": 200,
       "matchingPosts": 0,
       "lastPostAt": null,
       "note": "Перепечатки сообщений Донэнерго через MAX / администрацию; не полная лента отключений"
@@ -5454,12 +5543,23 @@
       "coverage": "partial",
       "transport": "regional_max",
       "url": "https://max.ru/id6164228703_gos",
-      "checkedAt": "2027-01-01T22:06:25.959000+00:00",
+      "checkedAt": "2027-01-02T02:38:41.246000+00:00",
       "matchingPosts": 0,
       "note": "Основная RSS-лента МЧС недоступна или устарела. Резерв — официальный канал МЧС в MAX через «Дон под контролем». Показаны проверенные предупреждения для Шахт и всей области. Охват частичный."
     }
   ],
   "archive": [
+    {
+      "id": "city-repost/0eaa0aa5d91b5098e9a5",
+      "publishedAt": "2027-01-01T13:06:09+03:00",
+      "text": "В Шахтах проводят ремонт трубопровода на улице Заветы Ильича\nВ связи с проведением аварийных работ по адресу: ул. Заветы Ильича д. 30 с 12-35 час. 1 января снижено давление при подаче воды.\nС нестабильным водоснабжением адреса:\nул. Погодина\nул. Благотворная\nул. Заветы Ильича\nул. Руставели\nул. Ялтинская\nул. Бобровской\nул. Латугина\nул. Молодежная\nул. Покрышкина\nул. Райниса\nул. Вышинского\nпер. Гавриловский\nул. Есенина\nпер. Щедрина\nпер. Марата.\nОриентировочное время завершения работ 17-00 часов 1 января.\nПодвоз воды будет осуществляться по заявкам абонентов. Телефон диспетчерской службы ГУП РО УРСВ88632855777 (многоканальный).\n#Шахты #ЖКХ #водоснабжение #АдминистрацияШахты",
+      "url": "https://newsrostov.ru/society/2027/01/01/624508.html",
+      "officialUrl": null,
+      "origin": "municipal_repost",
+      "source": "Администрация города Шахты — перепечатка",
+      "sourceId": "repost_rostov",
+      "mirror": "newsrostov.ru"
+    },
     {
       "id": "city-repost/7b1e3359fad48e6bc3a8",
       "publishedAt": "2027-01-01T13:04:16+03:00",
